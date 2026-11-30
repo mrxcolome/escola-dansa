@@ -43,6 +43,7 @@ Dades clau:
 
 <!-- BLOG-AUTO -->
 - [El blog](https://escoladansa.com/blog/): consells de dansa per a famílies i adults, guies per començar i vida d'escola
+- [Quin estil de dansa triar per començar al gener](https://escoladansa.com/blog/quin-estil-de-dansa-triar-gener/): Gener és un bon moment per començar a ballar. Et presentem tots els estils de l'escola, per a nens, joves i adults, perquè triïs el teu.
 - [Regalar dansa per Nadal](https://escoladansa.com/blog/regalar-dansa-per-nadal/): Un regal que no ocupa lloc a l'armari: com regalar classes de dansa a un fill, a una filla o a un adult, i començar al gener.
 - [Extraescolar de dansa: guia per a famílies](https://escoladansa.com/blog/extraescolar-de-dansa/): Des de quina edat, a l'escola o en una escola de dansa, quants dies a la setmana, horaris, preus i com començar, fins i tot amb el curs començat.
 - [El meu fill vol deixar la dansa: què fem?](https://escoladansa.com/blog/el-meu-fill-vol-deixar-la-dansa/): «No vull anar més a dansa.» Per què passa, com parlar-ne sense pressionar, què es pot provar abans de plegar i quan és millor deixar-ho estar.
@@ -78,6 +79,7 @@ Dades clau:
 ### En español
 
 - [El blog](https://escoladansa.com/es/blog/): consejos de danza para familias y adultos, guías para empezar y vida de escuela
+- [Qué estilo de baile elegir para empezar en enero](https://escoladansa.com/es/blog/que-estilo-de-baile-elegir-enero/): Enero es un buen momento para empezar a bailar. Te presentamos todos los estilos de la escuela, para niños, jóvenes y adultos, para que elijas el tuyo.
 - [Regalar danza por Navidad](https://escoladansa.com/es/blog/regalar-danza-por-navidad/): Un regalo que no ocupa sitio en el armario: cómo regalar clases de danza a un hijo, a una hija o a un adulto, y empezar en enero.
 - [Extraescolar de danza: guía para familias](https://escoladansa.com/es/blog/extraescolar-de-danza/): Desde qué edad, en el colegio o en una escuela de danza, cuántos días a la semana, horarios, precios y cómo empezar, incluso con el curso empezado.
 - [Mi hijo quiere dejar la danza: ¿qué hacemos?](https://escoladansa.com/es/blog/mi-hijo-quiere-dejar-la-danza/): «No quiero ir más a danza.» Por qué pasa, cómo hablarlo sin presionar, qué se puede probar antes de dejarlo y cuándo es mejor aceptarlo.

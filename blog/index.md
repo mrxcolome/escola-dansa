@@ -1,5 +1,6 @@
 # blog · consells de dansa i vida d’escola
 
+- [Quin estil de dansa triar per començar al gener](https://escoladansa.com/blog/quin-estil-de-dansa-triar-gener/) — Gener és un bon moment per començar a ballar. Et presentem tots els estils de l'escola, per a nens, joves i adults, perquè triïs el teu.
 - [Regalar dansa per Nadal](https://escoladansa.com/blog/regalar-dansa-per-nadal/) — Un regal que no ocupa lloc a l'armari: com regalar classes de dansa a un fill, a una filla o a un adult, i començar al gener.
 - [Extraescolar de dansa: guia per a famílies](https://escoladansa.com/blog/extraescolar-de-dansa/) — Des de quina edat, a l'escola o en una escola de dansa, quants dies a la setmana, horaris, preus i com començar, fins i tot amb el curs començat.
 - [El meu fill vol deixar la dansa: què fem?](https://escoladansa.com/blog/el-meu-fill-vol-deixar-la-dansa/) — «No vull anar més a dansa.» Per què passa, com parlar-ne sense pressionar, què es pot provar abans de plegar i quan és millor deixar-ho estar.

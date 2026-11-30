@@ -1,5 +1,6 @@
 # blog · consejos de danza y vida de escuela
 
+- [Qué estilo de baile elegir para empezar en enero](https://escoladansa.com/es/blog/que-estilo-de-baile-elegir-enero/) — Enero es un buen momento para empezar a bailar. Te presentamos todos los estilos de la escuela, para niños, jóvenes y adultos, para que elijas el tuyo.
 - [Regalar danza por Navidad](https://escoladansa.com/es/blog/regalar-danza-por-navidad/) — Un regalo que no ocupa sitio en el armario: cómo regalar clases de danza a un hijo, a una hija o a un adulto, y empezar en enero.
 - [Extraescolar de danza: guía para familias](https://escoladansa.com/es/blog/extraescolar-de-danza/) — Desde qué edad, en el colegio o en una escuela de danza, cuántos días a la semana, horarios, precios y cómo empezar, incluso con el curso empezado.
 - [Mi hijo quiere dejar la danza: ¿qué hacemos?](https://escoladansa.com/es/blog/mi-hijo-quiere-dejar-la-danza/) — «No quiero ir más a danza.» Por qué pasa, cómo hablarlo sin presionar, qué se puede probar antes de dejarlo y cuándo es mejor aceptarlo.

@@ -2997,6 +2997,138 @@ POSTS = [
              "Desde los 3 años, con los grupos de iniciación a la danza, y hasta adultos de cualquier edad."),
         ],
     },
+    {
+        "slug": "quin-estil-de-dansa-triar-gener",
+        "slug_es": "que-estilo-de-baile-elegir-enero",
+        "categoria": "començar",
+        "categoria_es": "empezar",
+        "data": "2026-12-01",
+        "data_ca": "1 de desembre de 2026",
+        "data_es": "1 de diciembre de 2026",
+        "minuts": 5,
+        "nom_wa": "dansa",
+        "nom_wa_es": "baile",
+        "og": "blog-graella-gener.jpg",
+        "img": "blog-graella-gener.jpg",
+        "img_alt": "La graella d'horaris de les classes, amb blocs granat, rosa i gris, penjada a la paret del passadís de l'escola al costat d'un calendari d'hivern, amb la llum de la tarda",
+        "img_alt_es": "El horario de las clases, con bloques granate, rosa y gris, colgado en la pared del pasillo de la escuela junto a un calendario de invierno, con la luz de la tarde",
+        "related_pagines": ["dansa-infantil", "dansa-adults", "horaris"],
+        "related_posts": ["triar-estil-dansa-fill", "comencar-dansa-adults", "classe-de-prova-gratuita"],
+        "title": "classes de dansa a Barcelona: quin estil triar al gener · escola de dansa cristina colomé",
+        "desc": "Vols començar a ballar al gener? Guia dels estils de dansa per a nens, joves i adults a Barcelona: clàssic, jazz, contemporani, hip-hop, k-pop, claqué, dansa oriental i més.",
+        "h1": "quin estil de dansa triar per començar al gener",
+        "excerpt": "Gener és un bon moment per començar a ballar. Et presentem tots els estils de l'escola, per a nens, joves i adults, perquè triïs el teu.",
+        "intro": "Després de festes arriba el moment dels bons propòsits, i ballar és dels que s'aguanten: és exercici, és música i és una estona per a tu. Si no saps per on començar, aquí tens tots els estils de l'escola, explicats en poques línies i separats per edats.",
+        "cos": """
+<p>Abans de res, una bona notícia: <strong>a la dansa s'hi pot entrar al gener</strong>. Els grups ja estan rodats però acullen alumnes nous tot el curs, i les professores adapten la classe perquè qui arriba es posi al dia sense presses. Ho expliquem a <a href="/blog/apuntar-se-amb-el-curs-comencat/">apuntar-se a dansa amb el curs començat</a>.</p>
+
+<h2>per als més petits (des dels 3 anys)</h2>
+<p><strong><a href="/dansa-infantil/">Iniciació a la dansa</a></strong>: és la porta d'entrada. Jocs, música i moviment per descobrir el cos, el ritme i l'espai. Cap als 5 o 6 anys ja poden triar un estil, i si dubteu, us pot ajudar la guia per <a href="/blog/triar-estil-dansa-fill/">triar l'estil de dansa del teu fill</a>.</p>
+
+<h2>els estils de base: per a nens, joves i adults</h2>
+<ul>
+<li><strong><a href="/ballet-classic/">Clàssic</a></strong>: la tècnica que sosté totes les altres. Postura, força, elegància i disciplina. Hi ha grups des d'infantils fins a adults, i qui vol pot preparar els exàmens de la Royal Academy of Dance.</li>
+<li><strong><a href="/jazz/">Jazz</a></strong>: energia, girs i coreografies amb música actual. Molt bo per agafar desimboltura i passar-s'ho bé des del primer dia.</li>
+<li><strong><a href="/dansa-contemporania/">Contemporani</a></strong>: més lliure i expressiu, treballa el terra, la respiració i la creativitat. Si dubtes entre aquest i el clàssic, llegeix <a href="/blog/classic-o-contemporani/">clàssic o contemporani?</a></li>
+<li><strong><a href="/hip-hop/">Hip-hop</a></strong>: dansa urbana, ritme i actitud. Agrada molt als nens i adolescents, i també tenim grup d'adults.</li>
+</ul>
+
+<h2>per als que volen ballar el que sona</h2>
+<ul>
+<li><strong><a href="/k-pop-heels/">K-pop</a></strong>: les coreografies dels grups coreans que els nens i adolescents veuen a les xarxes, apreses pas a pas.</li>
+<li><strong><a href="/k-pop-heels/">Heels</a></strong>: per a adults, coreografies amb talons que treballen la seguretat, la presència i l'estil.</li>
+</ul>
+
+<h2>estils amb personalitat pròpia</h2>
+<ul>
+<li><strong><a href="/claque/">Claqué</a></strong>: el ball que també és música, perquè els peus fan ritme. El fem en grups d'adults i és molt bo per a la memòria i la coordinació. Si t'hi animes, mira <a href="/blog/claque-adults-primera-classe/">què cal saber abans de la primera classe</a>.</li>
+<li><strong><a href="/dansa-oriental/">Dansa oriental</a></strong>: força, control i elegància, per a joves i adults.</li>
+<li><strong><a href="/ball-espanyol/">Espanyol</a></strong>: el braceig, el caràcter i la música de la tradició espanyola.</li>
+</ul>
+
+<h2>per moure't i trobar-te bé</h2>
+<p>Si el que busques és fer exercici amb música, sense pensar en la tècnica, tens la <strong><a href="/cos-benestar/">zumba</a></strong> i el <strong><a href="/fit-dance/">fit dance</a></strong>: suar, riure i sortir de classe amb energia. No cal cap experiència.</p>
+
+<h2>per als joves que ho volen tot</h2>
+<p>La <strong><a href="/formacio-escenica/">formació escènica</a></strong> és el pack dels divendres per als joves que volen anar més enllà: jazz, contemporani, hip-hop i dansa del ventre, en una sola tarda.</p>
+
+<h2>i ara, com ho triem?</h2>
+<ul>
+<li><strong>Pensa què t'agrada escoltar</strong>: la música és la millor pista. Si et mous amb el pop i el reggaeton, hip-hop o k-pop; si t'emociona la música clàssica, clàssic o contemporani.</li>
+<li><strong>Pensa què en vols treure</strong>: tècnica i disciplina, expressió, exercici o desconnectar.</li>
+<li><strong>Prova-ho</strong>: <a href="/blog/classe-de-prova-gratuita/">la primera classe és gratuïta</a>, i si l'estil no t'encaixa, en pots provar un altre.</li>
+</ul>
+<p>Truca'ns o escriu-nos per WhatsApp, explica'ns l'edat i quins dies et van bé, i et reservem la classe de prova per al gener. Pots veure tots els grups a la pàgina d'<a href="/horaris/">horaris</a> i les quotes a <a href="/preus/">preus</a>: aquest curs, un dia a la setmana va dels <strong>⟦m45.1⟧ €/mes</strong> (classes de 45 minuts) als <strong>⟦m60.1⟧ €/mes</strong> (classes d'1 hora).</p>
+<p>Som al carrer de Craywinckel, a Sant Gervasi, a dos minuts de l'FGC Av. Tibidabo.</p>
+""",
+        "faqs": [
+            ("es pot començar a ballar al gener?",
+             "Sí. Els grups acullen alumnes nous durant tot el curs, sense permanència, i abans pots fer una classe de prova gratuïta."),
+            ("quin estil de dansa és millor per començar?",
+             "Depèn de l'edat i del que t'agradi. Els més petits comencen amb iniciació a la dansa; després, el clàssic dona la base tècnica, el jazz i el hip-hop són molt engrescadors, i la zumba i el fit dance són per fer exercici amb música."),
+            ("puc començar de zero si soc adult?",
+             "Sí. Hi ha grups d'adults de clàssic, contemporani, jazz, hip-hop, claqué, dansa oriental i heels, també per a qui no ha ballat mai."),
+            ("quant costen les classes de dansa?",
+             "Aquest curs, un dia a la setmana costa ⟦m45.1⟧ €/mes en les classes de 45 minuts i ⟦m60.1⟧ €/mes en les d'1 hora. Els alumnes nous paguen també una matrícula de ⟦nova⟧ €. La primera classe és gratuïta."),
+        ],
+        "title_es": "clases de baile en Barcelona: qué estilo elegir en enero · escola de dansa cristina colomé",
+        "desc_es": "¿Quieres empezar a bailar en enero? Guía de los estilos de baile para niños, jóvenes y adultos en Barcelona: clásico, jazz, contemporáneo, hip-hop, k-pop, claqué y más.",
+        "h1_es": "qué estilo de baile elegir para empezar en enero",
+        "excerpt_es": "Enero es un buen momento para empezar a bailar. Te presentamos todos los estilos de la escuela, para niños, jóvenes y adultos, para que elijas el tuyo.",
+        "intro_es": "Después de fiestas llega el momento de los buenos propósitos, y bailar es de los que se mantienen: es ejercicio, es música y es un rato para ti. Si no sabes por dónde empezar, aquí tienes todos los estilos de nuestra academia de baile, explicados en pocas líneas y separados por edades.",
+        "cos_es": """
+<p>Antes de nada, una buena noticia: <strong>a las clases de baile se puede entrar en enero</strong>. Los grupos ya están rodados pero acogen alumnos nuevos todo el curso, y las profesoras adaptan la clase para que quien llega se ponga al día sin prisas. Lo explicamos en <a href="/es/blog/apuntarse-con-el-curso-empezado/">apuntarse a danza con el curso empezado</a>.</p>
+
+<h2>para los más pequeños (desde los 3 años)</h2>
+<p><strong><a href="/es/danza-infantil/">Iniciación a la danza</a></strong>: es la puerta de entrada. Juegos, música y movimiento para descubrir el cuerpo, el ritmo y el espacio. Hacia los 5 o 6 años ya pueden elegir un estilo, y si dudáis, os puede ayudar la guía para <a href="/es/blog/elegir-estilo-danza-hijo/">elegir el estilo de danza de tu hijo</a>.</p>
+
+<h2>los estilos de base: para niños, jóvenes y adultos</h2>
+<ul>
+<li><strong><a href="/es/ballet-clasico/">Clásico</a></strong>: la técnica que sostiene todas las demás. Postura, fuerza, elegancia y disciplina. Hay grupos desde infantiles hasta adultos, y quien quiere puede preparar los exámenes de la Royal Academy of Dance.</li>
+<li><strong><a href="/es/jazz/">Jazz</a></strong>: energía, giros y coreografías con música actual. Muy bueno para ganar soltura y pasarlo bien desde el primer día.</li>
+<li><strong><a href="/es/danza-contemporanea/">Contemporáneo</a></strong>: más libre y expresivo, trabaja el suelo, la respiración y la creatividad. Si dudas entre este y el clásico, lee <a href="/es/blog/clasico-o-contemporaneo/">¿clásico o contemporáneo?</a></li>
+<li><strong><a href="/es/hip-hop/">Hip-hop</a></strong>: baile urbano, ritmo y actitud. Gusta mucho a niños y adolescentes, y también tenemos grupo de adultos.</li>
+</ul>
+
+<h2>para los que quieren bailar lo que suena</h2>
+<ul>
+<li><strong><a href="/es/k-pop-heels/">K-pop</a></strong>: las coreografías de los grupos coreanos que los niños y adolescentes ven en las redes, aprendidas paso a paso.</li>
+<li><strong><a href="/es/k-pop-heels/">Heels</a></strong>: para adultos, coreografías con tacones que trabajan la seguridad, la presencia y el estilo.</li>
+</ul>
+
+<h2>estilos con personalidad propia</h2>
+<ul>
+<li><strong><a href="/es/claque/">Claqué</a></strong>: el baile que también es música, porque los pies hacen ritmo. Lo hacemos en grupos de adultos y es muy bueno para la memoria y la coordinación. Si te animas, mira <a href="/es/blog/claque-adultos-primera-clase/">qué saber antes de la primera clase</a>.</li>
+<li><strong><a href="/es/danza-oriental/">Danza oriental</a></strong>: fuerza, control y elegancia, para jóvenes y adultos.</li>
+<li><strong><a href="/es/baile-espanol/">Español</a></strong>: el braceo, el carácter y la música de la tradición española.</li>
+</ul>
+
+<h2>para moverte y sentirte bien</h2>
+<p>Si lo que buscas es hacer ejercicio con música, sin pensar en la técnica, tienes la <strong><a href="/es/cuerpo-bienestar/">zumba</a></strong> y el <strong><a href="/es/fit-dance/">fit dance</a></strong>: sudar, reír y salir de clase con energía. No hace falta experiencia.</p>
+
+<h2>para los jóvenes que lo quieren todo</h2>
+<p>La <strong><a href="/es/formacion-escenica/">formación escénica</a></strong> es el pack de los viernes para los jóvenes que quieren ir más allá: jazz, contemporáneo, hip-hop y danza del vientre, en una sola tarde.</p>
+
+<h2>y ahora, ¿cómo elegimos?</h2>
+<ul>
+<li><strong>Piensa qué te gusta escuchar</strong>: la música es la mejor pista. Si te mueves con el pop y el reguetón, hip-hop o k-pop; si te emociona la música clásica, clásico o contemporáneo.</li>
+<li><strong>Piensa qué quieres sacar</strong>: técnica y disciplina, expresión, ejercicio o desconectar.</li>
+<li><strong>Pruébalo</strong>: <a href="/es/blog/clase-de-prueba-gratuita/">la primera clase es gratuita</a>, y si el estilo no te encaja, puedes probar otro.</li>
+</ul>
+<p>Llámanos o escríbenos por WhatsApp, cuéntanos la edad y qué días te van bien, y te reservamos la clase de prueba para enero. Puedes ver todos los grupos en la página de <a href="/es/horarios/">horarios</a> y las cuotas en <a href="/es/precios/">precios</a>: este curso, un día a la semana va de los <strong>⟦m45.1⟧ €/mes</strong> (clases de 45 minutos) a los <strong>⟦m60.1⟧ €/mes</strong> (clases de 1 hora).</p>
+<p>Estamos en la calle Craywinckel, en Sant Gervasi, a dos minutos del FGC Av. Tibidabo.</p>
+""",
+        "faqs_es": [
+            ("¿se puede empezar a bailar en enero?",
+             "Sí. Los grupos acogen alumnos nuevos durante todo el curso, sin permanencia, y antes puedes hacer una clase de prueba gratuita."),
+            ("¿qué estilo de baile es mejor para empezar?",
+             "Depende de la edad y de lo que te guste. Los más pequeños empiezan con iniciación a la danza; después, el clásico da la base técnica, el jazz y el hip-hop son muy motivadores, y la zumba y el fit dance son para hacer ejercicio con música."),
+            ("¿puedo empezar desde cero si soy adulto?",
+             "Sí. Hay grupos de adultos de clásico, contemporáneo, jazz, hip-hop, claqué, danza oriental y heels, también para quien no ha bailado nunca."),
+            ("¿cuánto cuestan las clases de baile?",
+             "Este curso, un día a la semana cuesta ⟦m45.1⟧ €/mes en las clases de 45 minutos y ⟦m60.1⟧ €/mes en las de 1 hora. Los alumnos nuevos pagan también una matrícula de ⟦nova⟧ €. La primera clase es gratuita."),
+        ],
+    },
 ]
 
 

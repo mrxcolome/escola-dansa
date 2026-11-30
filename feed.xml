@@ -6,7 +6,15 @@
     <atom:link href="https://escoladansa.com/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Consells de dansa per a famílies i adults, i vida d&#x27;escola, des de Sant Gervasi (Barcelona).</description>
     <language>ca</language>
-    <lastBuildDate>Thu, 19 Nov 2026 08:00:00 +0200</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 08:00:00 +0200</lastBuildDate>
+    <item>
+      <title>Quin estil de dansa triar per començar al gener</title>
+      <link>https://escoladansa.com/blog/quin-estil-de-dansa-triar-gener/</link>
+      <guid isPermaLink="true">https://escoladansa.com/blog/quin-estil-de-dansa-triar-gener/</guid>
+      <pubDate>Tue, 01 Dec 2026 08:00:00 +0200</pubDate>
+      <description>Vols començar a ballar al gener? Guia dels estils de dansa per a nens, joves i adults a Barcelona: clàssic, jazz, contemporani, hip-hop, k-pop, claqué, dansa oriental i més.</description>
+      <enclosure url="https://escoladansa.com/assets/blog-graella-gener.jpg" type="image/jpeg" length="150000"/>
+    </item>
     <item>
       <title>Regalar dansa per Nadal</title>
       <link>https://escoladansa.com/blog/regalar-dansa-per-nadal/</link>
