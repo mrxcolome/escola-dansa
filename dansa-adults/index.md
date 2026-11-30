@@ -25,7 +25,7 @@ la quota la marca la durada de les classes: des de 56 €/mes (classes de 45 min
 
 ### quins horaris fan les classes d'adults?
 
-la majoria són als vespres, entre les 18.30 i les 21.45, perfectes per després de la feina. i al matí, el barre (dilluns i dimecres) i el cos i moviment (dijous), a les 10.
+la majoria són als vespres, entre les 18.30 i les 21.45, perfectes per després de la feina. i al matí, el barre, dilluns i dimecres a les 10.
 
 ### quant costen les classes per a adults?
 

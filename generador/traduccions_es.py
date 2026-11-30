@@ -112,7 +112,7 @@ TRADUCCIONS_ES = {
             ("nunca he hecho claqué: ¿qué grupo me toca?",
              "no hace falta haberlo hecho nunca: al grupo de adultos se puede entrar desde cero. cuéntanos tu base de danza y de ritmo para que podamos orientarte, y el primer día es de prueba."),
             ("¿los niños pueden hacer claqué?",
-             "el claqué lo empezamos a partir de la etapa juvenil. para los más pequeños recomendamos empezar por jazz, clásico o hip-hop y dar el paso después."),
+             "el claqué lo hacemos en grupos de adultos. para los más pequeños y los jóvenes recomendamos jazz, clásico o hip-hop, que también trabajan el ritmo."),
         ],
     },
     "ball-espanyol": {
@@ -216,7 +216,7 @@ TRADUCCIONS_ES = {
         "desc": "clases de yoga, barre y zumba en Sant Gervasi (Barcelona): cuídate bailando, por las mañanas y por las noches. primera clase de prueba gratuita.",
         "h1": "cuerpo & bienestar",
         "intro": "cuidarse también es bailar. yoga para respirar, barre para tonificar con ADN de danza y zumba para sudar sonriendo.",
-        "per_a_qui": "para adultos de todas las edades y condiciones físicas: el barre por las mañanas (lunes y miércoles a las 10 h), cuerpo y movimiento el jueves a las 10 h, y el yoga y la zumba por las noches. ninguna de estas clases pide experiencia — solo ganas de encontrarte bien.",
+        "per_a_qui": "para adultos de todas las edades y condiciones físicas: el barre por las mañanas (lunes y miércoles a las 10 h), y el yoga y la zumba por las noches. ninguna de estas clases pide experiencia — solo ganas de encontrarte bien.",
         "beneficis": [
             ("barre: tonificación con elegancia", "lo mejor del ballet (postura, piernas, core) sin necesidad de saber bailar."),
             ("yoga: respirar y desconectar", "flexibilidad, calma y una pausa de verdad en la semana."),
@@ -313,7 +313,7 @@ TRADUCCIONS_ES = {
             ("tengo más de 40/50/60 años: ¿puedo empezar?",
              "¡claro que sí! en la escuela decimos que bailamos de 0 a 99. elige una disciplina de iniciación o el barre y empieza a tu ritmo."),
             ("¿qué horarios tienen las clases de adultos?",
-             "la mayoría son por la noche, entre las 18.30 y las 21.45, perfectas para después del trabajo. y por la mañana, el barre (lunes y miércoles) y cuerpo y movimiento (jueves), a las 10."),
+             "la mayoría son por la noche, entre las 18.30 y las 21.45, perfectas para después del trabajo. y por la mañana, el barre, lunes y miércoles a las 10."),
             ("¿cuánto cuestan las clases para adultos?",
              "desde ⟦m60.1⟧ €/mes (1 día por semana) hasta ⟦mmes60.4⟧ €/mes (4 días de clases de más de una hora), con opción trimestral. la primera clase de prueba es gratuita."),
         ],

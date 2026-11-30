@@ -163,7 +163,7 @@ PAGINES = [
             ("mai no he fet claqué: quin grup em toca?",
              "no cal haver-ne fet mai: al grup d'adults s'hi pot entrar de zero. explica'ns la teva base de dansa i de ritme perquè et puguem orientar, i el primer dia és de prova."),
             ("els nens poden fer claqué?",
-             "el claqué el comencem a partir de l'etapa juvenil. per als més petits recomanem començar per jazz, clàssic o hip-hop i fer el pas després."),
+             "el claqué el fem en grups d'adults. per als més petits i els joves recomanem jazz, clàssic o hip-hop, que també treballen el ritme."),
         ],
         "related": ["jazz", "musical-interpretacio", "dansa-adults"],
         "posts": ["claque-adults-primera-classe", "claque-el-ball-que-sona"],
@@ -281,7 +281,7 @@ PAGINES = [
         "desc": "classes de ioga, barre i zumba a Sant Gervasi (Barcelona): cuida't ballant, als matins i als vespres. primera classe de prova gratuïta.",
         "h1": "cos & benestar",
         "intro": "cuidar-se també és ballar. ioga per respirar, barre per tonificar amb ADN de dansa i zumba per suar somrient.",
-        "per_a_qui": "per a adults de totes les edats i condicions físiques: el barre als matins (dilluns i dimecres a les 10 h), el cos i moviment el dijous a les 10 h, i el ioga i la zumba als vespres. cap d'aquestes classes demana experiència — només ganes de trobar-te bé.",
+        "per_a_qui": "per a adults de totes les edats i condicions físiques: el barre als matins (dilluns i dimecres a les 10 h), i el ioga i la zumba als vespres. cap d'aquestes classes demana experiència — només ganes de trobar-te bé.",
         "beneficis": [
             ("barre: tonificació amb elegància", "el millor del ballet (postura, cames, core) sense necessitat de saber ballar."),
             ("ioga: respirar i desconnectar", "flexibilitat, calma i una pausa de veritat en la setmana."),
@@ -384,7 +384,7 @@ PAGINES = [
             ("tinc més de 40/50/60 anys: puc començar?",
              "és clar que sí — a l'escola diem que ballem de 0 a 99. tria una disciplina d'iniciació o el barre i comença al teu ritme."),
             ("quins horaris fan les classes d'adults?",
-             "la majoria són als vespres, entre les 18.30 i les 21.45, perfectes per després de la feina. i al matí, el barre (dilluns i dimecres) i el cos i moviment (dijous), a les 10."),
+             "la majoria són als vespres, entre les 18.30 i les 21.45, perfectes per després de la feina. i al matí, el barre, dilluns i dimecres a les 10."),
             ("quant costen les classes per a adults?",
              "des de ⟦m60.1⟧ €/mes (1 dia per setmana) fins a ⟦mmes60.4⟧ €/mes (4 dies de classes de més d'una hora), amb opció trimestral. la primera classe de prova és gratuïta."),
         ],
@@ -1281,8 +1281,8 @@ def _trad_grup(s):
     for a, b in [("adults bàsic", "adultos básico"), ("adults avançat", "adultos avanzado"),
                  ("adults intermedi", "adultos intermedio"), ("adults iniciació", "adultos iniciación"),
                  ("juvenil avançat", "juvenil avanzado"), ("juvenil intermedi", "juvenil intermedio"),
-                 ("grup ", "grupo "), ("infantil i juvenil", "infantil y juvenil"), ("jazz, hip-hop, claqué, cant i interpretació",
-                                       "jazz, hip-hop, claqué, canto e interpretación"), ("adults", "adultos")]:
+                 ("grup ", "grupo "), ("infantil i juvenil", "infantil y juvenil"), ("jazz, contemporani, hip-hop i dansa del ventre",
+                                       "jazz, contemporáneo, hip-hop y danza del vientre"), ("adults", "adultos")]:
         s = s.replace(a, b)
     return s
 

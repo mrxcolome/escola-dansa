@@ -1104,7 +1104,7 @@ POSTS = [
 <p>El claqué va néixer als Estats Units de la trobada entre les danses percudides irlandeses i els ritmes africans, i va viure la seva edat daurada amb el swing i els grans musicals de Hollywood. Fred Astaire, Ginger Rogers, Gene Kelly... Quan en fas, entres en una tradició de gairebé dos segles — i t'adones que aquella elegància de les pel·lícules en blanc i negre s'aprèn pas a pas.</p>
 
 <h2>per a qui és?</h2>
-<p>Aquesta és la millor part: <strong>per a gairebé tothom</strong>. Els nens hi aprenen ritme i coordinació d'una manera que sembla màgia; els adolescents hi troben una habilitat que ningú més té; i els adults el descobreixen com una gimnàstica mental i física fantàstica — memòria, ritme, cames i riures, tot alhora. A l'escola tenim grups juvenils i d'adults, i el nivell es construeix des de zero.</p>
+<p>Aquesta és la millor part: <strong>per a gairebé tothom</strong>. Els nens hi aprenen ritme i coordinació d'una manera que sembla màgia; els adolescents hi troben una habilitat que ningú més té; i els adults el descobreixen com una gimnàstica mental i física fantàstica — memòria, ritme, cames i riures, tot alhora. A l'escola el fem en grups d'adults, i el nivell es construeix des de zero.</p>
 
 <h2>prova-ho: el so et convencerà</h2>
 <p>El claqué s'ha de sentir als peus. Vine a fer una <a href="/blog/classe-de-prova-gratuita/">classe de prova gratuïta</a> — les primeres classes es poden fer amb sabata de sola dura mentre decideixes — i mira els horaris dels grups a la <a href="/horaris/">graella</a>. T'avisem d'una cosa: el «tap-tap» és addictiu.</p>
@@ -1116,7 +1116,7 @@ POSTS = [
             ("necessito sabates de claqué per provar?",
              "Per a la classe de prova no: unes sabates de sola dura serveixen per començar. Si t'hi quedes, t'orientem sobre quines comprar."),
             ("el claqué és per a nens o per a adults?",
-             "Per a tots dos: tenim grups juvenils i d'adults. És de les disciplines que millor envelleixen — es pot començar i gaudir a qualsevol edat."),
+             "A l'escola el fem en grups d'adults. És de les disciplines que millor envelleixen — es pot començar i gaudir a qualsevol edat."),
         ],
 
         "title_es": "qué es el claqué: el baile que también es música · escola de dansa cristina colomé",
@@ -1136,7 +1136,7 @@ POSTS = [
 <p>El claqué nació en Estados Unidos del encuentro entre las danzas percutidas irlandesas y los ritmos africanos, y vivió su edad dorada con el swing y los grandes musicales de Hollywood. Fred Astaire, Ginger Rogers, Gene Kelly... Cuando lo practicas, entras en una tradición de casi dos siglos — y descubres que aquella elegancia de las películas en blanco y negro se aprende paso a paso.</p>
 
 <h2>¿para quién es?</h2>
-<p>Esta es la mejor parte: <strong>para casi todo el mundo</strong>. Los niños aprenden ritmo y coordinación de una manera que parece magia; los adolescentes encuentran una habilidad que nadie más tiene; y los adultos lo descubren como una gimnasia mental y física fantástica — memoria, ritmo, piernas y risas, todo a la vez. En la escuela tenemos grupos juveniles y de adultos, y el nivel se construye desde cero.</p>
+<p>Esta es la mejor parte: <strong>para casi todo el mundo</strong>. Los niños aprenden ritmo y coordinación de una manera que parece magia; los adolescentes encuentran una habilidad que nadie más tiene; y los adultos lo descubren como una gimnasia mental y física fantástica — memoria, ritmo, piernas y risas, todo a la vez. En la escuela lo hacemos en grupos de adultos, y el nivel se construye desde cero.</p>
 
 <h2>pruébalo: el sonido te convencerá</h2>
 <p>El claqué hay que sentirlo en los pies. Ven a hacer una <a href="/es/blog/clase-de-prueba-gratuita/">clase de prueba gratuita</a> — las primeras clases se pueden hacer con zapato de suela dura mientras decides — y mira los horarios de los grupos en la <a href="/es/horarios/">parrilla</a>. Te avisamos de una cosa: el «tap-tap» es adictivo.</p>
@@ -1148,7 +1148,7 @@ POSTS = [
             ("¿necesito zapatos de claqué para probar?",
              "Para la clase de prueba no: unos zapatos de suela dura sirven para empezar. Si te quedas, te orientamos sobre cuáles comprar."),
             ("¿el claqué es para niños o para adultos?",
-             "Para ambos: tenemos grupos juveniles y de adultos. Es de las disciplinas que mejor envejecen — se puede empezar y disfrutar a cualquier edad."),
+             "En la escuela lo hacemos en grupos de adultos. Es de las disciplinas que mejor envejecen — se puede empezar y disfrutar a cualquier edad."),
         ],
     },
 

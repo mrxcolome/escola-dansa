@@ -4,7 +4,7 @@ cuidarse también es bailar. yoga para respirar, barre para tonificar con ADN de
 
 ## para quién
 
-para adultos de todas las edades y condiciones físicas: el barre por las mañanas (lunes y miércoles a las 10 h), cuerpo y movimiento el jueves a las 10 h, y el yoga y la zumba por las noches. ninguna de estas clases pide experiencia — solo ganas de encontrarte bien.
+para adultos de todas las edades y condiciones físicas: el barre por las mañanas (lunes y miércoles a las 10 h), y el yoga y la zumba por las noches. ninguna de estas clases pide experiencia — solo ganas de encontrarte bien.
 
 ## beneficios
 

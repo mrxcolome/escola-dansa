@@ -35,7 +35,7 @@ no hace falta haberlo hecho nunca: al grupo de adultos se puede entrar desde cer
 
 ### ¿los niños pueden hacer claqué?
 
-el claqué lo empezamos a partir de la etapa juvenil. para los más pequeños recomendamos empezar por jazz, clásico o hip-hop y dar el paso después.
+el claqué lo hacemos en grupos de adultos. para los más pequeños y los jóvenes recomendamos jazz, clásico o hip-hop, que también trabajan el ritmo.
 
 ---
 

@@ -25,7 +25,7 @@ la cuota la marca la duración de las clases: desde 56 €/mes (clases de 45 min
 
 ### ¿qué horarios tienen las clases de adultos?
 
-la mayoría son por la noche, entre las 18.30 y las 21.45, perfectas para después del trabajo. y por la mañana, el barre (lunes y miércoles) y cuerpo y movimiento (jueves), a las 10.
+la mayoría son por la noche, entre las 18.30 y las 21.45, perfectas para después del trabajo. y por la mañana, el barre, lunes y miércoles a las 10.
 
 ### ¿cuánto cuestan las clases para adultos?
 

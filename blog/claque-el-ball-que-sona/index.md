@@ -18,7 +18,7 @@ El claqué va néixer als Estats Units de la trobada entre les danses percudides
 
 ## Per a qui és?
 
-Aquesta és la millor part: **per a gairebé tothom**. Els nens hi aprenen ritme i coordinació d'una manera que sembla màgia; els adolescents hi troben una habilitat que ningú més té; i els adults el descobreixen com una gimnàstica mental i física fantàstica — memòria, ritme, cames i riures, tot alhora. A l'escola tenim grups juvenils i d'adults, i el nivell es construeix des de zero.
+Aquesta és la millor part: **per a gairebé tothom**. Els nens hi aprenen ritme i coordinació d'una manera que sembla màgia; els adolescents hi troben una habilitat que ningú més té; i els adults el descobreixen com una gimnàstica mental i física fantàstica — memòria, ritme, cames i riures, tot alhora. A l'escola el fem en grups d'adults, i el nivell es construeix des de zero.
 
 ## Prova-ho: el so et convencerà
 
@@ -38,7 +38,7 @@ Per a la classe de prova no: unes sabates de sola dura serveixen per començar. 
 
 ### El claqué és per a nens o per a adults?
 
-Per a tots dos: tenim grups juvenils i d'adults. És de les disciplines que millor envelleixen — es pot començar i gaudir a qualsevol edat.
+A l'escola el fem en grups d'adults. És de les disciplines que millor envelleixen — es pot començar i gaudir a qualsevol edat.
 
 ---
 

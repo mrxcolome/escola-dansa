@@ -18,7 +18,7 @@ El claqué nació en Estados Unidos del encuentro entre las danzas percutidas ir
 
 ## ¿para quién es?
 
-Esta es la mejor parte: **para casi todo el mundo**. Los niños aprenden ritmo y coordinación de una manera que parece magia; los adolescentes encuentran una habilidad que nadie más tiene; y los adultos lo descubren como una gimnasia mental y física fantástica — memoria, ritmo, piernas y risas, todo a la vez. En la escuela tenemos grupos juveniles y de adultos, y el nivel se construye desde cero.
+Esta es la mejor parte: **para casi todo el mundo**. Los niños aprenden ritmo y coordinación de una manera que parece magia; los adolescentes encuentran una habilidad que nadie más tiene; y los adultos lo descubren como una gimnasia mental y física fantástica — memoria, ritmo, piernas y risas, todo a la vez. En la escuela lo hacemos en grupos de adultos, y el nivel se construye desde cero.
 
 ## Pruébalo: el sonido te convencerá
 
@@ -38,7 +38,7 @@ Para la clase de prueba no: unos zapatos de suela dura sirven para empezar. Si t
 
 ### ¿el claqué es para niños o para adultos?
 
-Para ambos: tenemos grupos juveniles y de adultos. Es de las disciplinas que mejor envejecen — se puede empezar y disfrutar a cualquier edad.
+En la escuela lo hacemos en grupos de adultos. Es de las disciplinas que mejor envejecen — se puede empezar y disfrutar a cualquier edad.
 
 ---
 

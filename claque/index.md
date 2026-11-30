@@ -35,7 +35,7 @@ no cal haver-ne fet mai: al grup d'adults s'hi pot entrar de zero. explica'ns la
 
 ### els nens poden fer claqué?
 
-el claqué el comencem a partir de l'etapa juvenil. per als més petits recomanem començar per jazz, clàssic o hip-hop i fer el pas després.
+el claqué el fem en grups d'adults. per als més petits i els joves recomanem jazz, clàssic o hip-hop, que també treballen el ritme.
 
 ---
 
