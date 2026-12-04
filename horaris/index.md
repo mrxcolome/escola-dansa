@@ -41,7 +41,7 @@
 | 17.30 | clàssic | juvenil II | sala H |
 | 17.30 | clàssic | infantil I | sala C |
 | 17.45 | jazz | infantil II | sala N |
-| 18.15 | contemporani | juvenil II | sala H |
+| 18.30 | contemporani | juvenil II | sala H |
 | 18.30 | clàssic | infantil II | sala N |
 | 18.30 | clàssic | adults I | sala C |
 | 19.30 | clàssic | adults III | sala H |
