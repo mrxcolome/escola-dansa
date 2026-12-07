@@ -1868,7 +1868,7 @@ POSTS = [
 <p>Per no predicar en va, les nostres, curtes i comprovables:</p>
 <ul>
 <li><strong>Qui fa classe</strong> — la Cristina Colomé i el seu equip de professores. Fa més de 25 anys que l'escola és al mateix lloc de Sant Gervasi, al carrer de Craywinckel, 25.</li>
-<li><strong>Què s'hi fa</strong> — dotze disciplines i 56 classes cada setmana, des dels 3 anys fins als adults, repartides en tres sales.</li>
+<li><strong>Què s'hi fa</strong> — dotze disciplines i més de 50 classes cada setmana, des dels 3 anys fins als adults, repartides en tres sales.</li>
 <li><strong>Quan</strong> — tardes de dilluns a divendres, i barre al matí dilluns i dimecres. La graella sencera és a <a href="/horaris/">horaris</a>.</li>
 <li><strong>Quant</strong> — ⟦m45.1⟧ € al mes una activitat de 45 minuts i ⟦m60.1⟧ € una d'1 hora (la tarifa la marca la durada de la classe); com més activitats, més econòmica surt cadascuna, i pagant per trimestres encara s'estalvia. Matrícula de ⟦renovacio⟧ € en renovar i ⟦nova⟧ € en una alta nova. Tot publicat a <a href="/preus/">preus</a>.</li>
 <li><strong>Sense compromís</strong> — la <a href="/blog/classe-de-prova-gratuita/">classe de prova és gratuïta</a>, no hi ha permanència i es pot canviar de grup o d'estil parlant amb recepció.</li>
@@ -1931,7 +1931,7 @@ POSTS = [
 <p>Para no predicar en vano, las nuestras, cortas y comprobables:</p>
 <ul>
 <li><strong>Quién da clase</strong> — Cristina Colomé y su equipo de profesoras. Hace más de 25 años que la escuela está en el mismo sitio de Sant Gervasi, en la calle de Craywinckel, 25.</li>
-<li><strong>Qué se hace</strong> — doce disciplinas y 56 clases cada semana, desde los 3 años hasta adultos, repartidas en tres salas.</li>
+<li><strong>Qué se hace</strong> — doce disciplinas y más de 50 clases cada semana, desde los 3 años hasta adultos, repartidas en tres salas.</li>
 <li><strong>Cuándo</strong> — tardes de lunes a viernes, y barre por la mañana lunes y miércoles. El horario completo está en <a href="/es/horarios/">horarios</a>.</li>
 <li><strong>Cuánto</strong> — ⟦m45.1⟧ € al mes una actividad de 45 minutos y ⟦m60.1⟧ € una de 1 hora (la tarifa la marca la duración de la clase); cuantas más actividades, más económica sale cada una, y pagando por trimestres aún se ahorra. Matrícula de ⟦renovacio⟧ € al renovar y ⟦nova⟧ € en un alta nueva. Todo publicado en <a href="/es/precios/">precios</a>.</li>
 <li><strong>Sin compromiso</strong> — la <a href="/es/blog/clase-de-prueba-gratuita/">clase de prueba es gratuita</a>, no hay permanencia y se puede cambiar de grupo o de estilo hablando con recepción.</li>

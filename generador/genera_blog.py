@@ -114,11 +114,13 @@ ESCOLA_LD = {
 # El blog es l'unic espai amb majuscules: els POSTS (titular, segons titulars
 # i bodycopy) van capitalitzats; la portada i la UI mantenen la minuscula de marca.
 def maj(t):
-    return t[0].upper() + t[1:] if t else t
+    # «¿a qué edad…?» → «¿A qué edad…?»: la majúscula va després dels signes d'obertura
+    i = len(t) - len(t.lstrip('¿¡'))
+    return t[:i] + t[i].upper() + t[i + 1:] if i < len(t) else t
 
 
 def cos_amb_majuscules(c):
-    return re.sub(r'<(h[23])([^>]*)>\s*(.)', lambda m: '<' + m.group(1) + m.group(2) + '>' + m.group(3).upper(), c)
+    return re.sub(r'<(h[23])([^>]*)>\s*([¿¡]?.)', lambda m: '<' + m.group(1) + m.group(2) + '>' + maj(m.group(3)), c)
 
 
 def ld_post(p, lang):
@@ -406,7 +408,7 @@ def pagina_index(lang):
 # ─────────────────────────────────────────────────────────────────────────────
 # SITEMAP — font única: pàgines del generador + home + blog
 # ─────────────────────────────────────────────────────────────────────────────
-LASTMOD_PAGINES = "2026-11-19"  # actualitzar quan es toquin les pàgines estàtiques
+LASTMOD_PAGINES = "2026-12-07"  # actualitzar quan es toquin les pàgines estàtiques
 
 
 def sitemap():

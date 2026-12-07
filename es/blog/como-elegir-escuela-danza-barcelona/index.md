@@ -54,7 +54,7 @@ Para no predicar en vano, las nuestras, cortas y comprobables:
 
 - **Quién da clase** — Cristina Colomé y su equipo de profesoras. Hace más de 25 años que la escuela está en el mismo sitio de Sant Gervasi, en la calle de Craywinckel, 25.
 
-- **Qué se hace** — doce disciplinas y 56 clases cada semana, desde los 3 años hasta adultos, repartidas en tres salas.
+- **Qué se hace** — doce disciplinas y más de 50 clases cada semana, desde los 3 años hasta adultos, repartidas en tres salas.
 
 - **Cuándo** — tardes de lunes a viernes, y barre por la mañana lunes y miércoles. El horario completo está en [horarios](/es/horarios/).
 

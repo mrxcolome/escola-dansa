@@ -156,7 +156,7 @@ PARELLES = [
      '<p>iniciación, infantil, juvenil y adultos · puntas · preparación RAD</p>'),
     ('<p>moviment lliure i orgànic, tècnica i creació</p>', '<p>movimiento libre y orgánico, técnica y creación</p>'),
     ('<p>energia, ritme i coreografia per a totes les edats</p>', '<p>energía, ritmo y coreografía para todas las edades</p>'),
-    ("<p>estils urbans des d'infantil fins a adults avançat</p>", '<p>estilos urbanos desde infantil hasta adultos avanzado</p>'),
+    ("<p>estils urbans des d'infantil fins a adults</p>", '<p>estilos urbanos desde infantil hasta adultos</p>'),
     ('<p>el ritme als peus, per a adults</p>', '<p>el ritmo en los pies, para adultos</p>'),
     ('<h3>ball espanyol</h3>', '<h3>baile español</h3>'),
     ('<p>tradició, caràcter i tècnica espanyola</p>', '<p>tradición, carácter y técnica española</p>'),

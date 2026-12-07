@@ -38,7 +38,7 @@ def main():
     nova = {}
     for c in classes:  # ja venen ordenades per dia, hora i sala
         fila = [c["hora"], c["activitat"], c["grup"], c["sala"]]
-        if c.get("actiu") is False:  # classe que encara no va: a la web surt com a «properament»
+        if c.get("actiu") is False:  # classe apagada al Backstage: es marca, però a la web surt com la resta (decisió del 18-nov)
             fila.append("properament")
         nova.setdefault(c["dia"], []).append(fila)
     nova = {d: nova[d] for d in DIES if d in nova}

@@ -4,7 +4,7 @@ estilos urbanos, coreos actuales y mucha actitud. el hip-hop es la disciplina pr
 
 ## para quién
 
-desde infantil hasta adultos avanzado, con grupos juveniles por niveles. si tu hijo o hija baila todo el día delante del espejo, o si tú quieres aprender las coreos que ves en redes, aquí es donde empezar.
+desde infantil hasta adultos, con grupos juveniles por niveles. si tu hijo o hija baila todo el día delante del espejo, o si tú quieres aprender las coreos que ves en redes, aquí es donde empezar.
 
 ## beneficios
 
@@ -34,7 +34,7 @@ es una de las mejores puertas de entrada: música que conocen, movimientos natur
 
 ### ¿hacéis hip-hop para adultos?
 
-sí, hay grupo de adultos avanzado los miércoles por la noche. si tu nivel es inicial, cuéntanoslo y te recomendamos el mejor encaje.
+sí, hay grupo de adultos por la noche: el día y la hora los tienes en el horario de esta página. cuéntanos qué nivel tienes y te recomendamos el mejor encaje.
 
 ### ¿qué estilos urbanos trabajáis?
 

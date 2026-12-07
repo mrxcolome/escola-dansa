@@ -4,7 +4,7 @@ estils urbans, coreos actuals i molta actitud. el hip-hop és la disciplina pref
 
 ## per a qui
 
-des d'infantil fins a adults avançat, amb grups juvenils per nivells. si el teu fill o filla balla tot el dia davant del mirall, o si tu mateix vols aprendre les coreos que veus a les xarxes, aquí és on començar.
+des d'infantil fins a adults, amb grups juvenils per nivells. si el teu fill o filla balla tot el dia davant del mirall, o si tu mateix vols aprendre les coreos que veus a les xarxes, aquí és on començar.
 
 ## beneficis
 
@@ -34,7 +34,7 @@ la quota la marca la durada de les classes: des de 56 €/mes (classes de 45 min
 
 ### feu hip-hop per a adults?
 
-sí, hi ha grup d'adults avançat els dimecres al vespre. si el teu nivell és inicial, explica'ns-ho i et recomanem el millor encaix.
+sí, hi ha grup d'adults al vespre: el dia i l'hora els tens a l'horari d'aquesta pàgina. explica'ns quin nivell tens i et recomanem el millor encaix.
 
 ### quins estils urbans treballeu?
 

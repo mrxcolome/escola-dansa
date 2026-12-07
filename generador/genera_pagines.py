@@ -126,7 +126,7 @@ PAGINES = [
         "desc": "classes de hip-hop i danses urbanes a Sant Gervasi (Barcelona) per a nens, joves i adults, de d'iniciació a avançat. primera classe de prova gratuïta.",
         "h1": "hip-hop",
         "intro": "estils urbans, coreos actuals i molta actitud. el hip-hop és la disciplina preferida dels que volen ballar el que sona ara mateix.",
-        "per_a_qui": "des d'infantil fins a adults avançat, amb grups juvenils per nivells. si el teu fill o filla balla tot el dia davant del mirall, o si tu mateix vols aprendre les coreos que veus a les xarxes, aquí és on començar.",
+        "per_a_qui": "des d'infantil fins a adults, amb grups juvenils per nivells. si el teu fill o filla balla tot el dia davant del mirall, o si tu mateix vols aprendre les coreos que veus a les xarxes, aquí és on començar.",
         "beneficis": [
             ("actitud i confiança", "el hip-hop treballa la presència: ballar amb seguretat es contagia a la resta de la vida."),
             ("forma física de veritat", "potència, resistència i control — una classe urbana crema energia de valent."),
@@ -136,7 +136,7 @@ PAGINES = [
             ("el meu fill no ha ballat mai: pot començar amb hip-hop?",
              "és una de les millors portes d'entrada: música que coneixen, moviments naturals i grups per edats. la primera classe de prova és gratuïta."),
             ("feu hip-hop per a adults?",
-             "sí, hi ha grup d'adults avançat els dimecres al vespre. si el teu nivell és inicial, explica'ns-ho i et recomanem el millor encaix."),
+             "sí, hi ha grup d'adults al vespre: el dia i l'hora els tens a l'horari d'aquesta pàgina. explica'ns quin nivell tens i et recomanem el millor encaix."),
             ("quins estils urbans treballeu?",
              "la base és el hip-hop amb obertura a altres estils urbans segons el grup i la coreografia. i si t'estira el k-pop o els heels, també en fem classes!"),
         ],
@@ -372,7 +372,7 @@ PAGINES = [
             ("ballet clàssic", "ballet-classic", "d'iniciació a avançat — també si comences de zero"),
             ("contemporani", "dansa-contemporania", "expressió i moviment lliure, intermedi i avançat"),
             ("jazz", "jazz", "grups bàsic i intermedi, energia pura"),
-            ("hip-hop", "hip-hop", "urbà per a adults avançats"),
+            ("hip-hop", "hip-hop", "urbà per a adults"),
             ("claqué", "claque", "el ritme als peus, nivell intermedi"),
             ("ball espanyol", "ball-espanyol", "tradició i caràcter, nivell intermedi"),
             ("dansa oriental", "dansa-oriental", "dansa del ventre, nivell avançat"),
@@ -793,8 +793,8 @@ def bloc_posts(p, lang="ca"):
 # ─────────────────────────────────────────────────────────────────────────────
 # la graella ve del Backstage (backstage.escoladansa.com/graella-publica), que n'és l'única font:
 # sincronitza_graella.py la desa a graella.json i el workflow «graella» regenera i publica la web
-# Una fila amb 5è element «properament» és una classe inactiva al Backstage: surt als horaris
-# amb l'etiqueta «properament» (marca AVIAT al grup, que aviat() converteix en HTML o text).
+# Una fila amb 5è element «properament» és una classe inactiva al Backstage. Des del 18-nov a la
+# web surt com la resta, sense etiqueta (vegeu GRAELLA); AVIAT i aviat() queden per si es recupera.
 AVIAT = "⟨properament⟩"
 with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "graella.json"), encoding="utf-8") as _f:
     # decisió del Xavi (18-nov): a la web les inactives surten com la resta, sense etiqueta.

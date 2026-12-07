@@ -54,7 +54,7 @@ Per no predicar en va, les nostres, curtes i comprovables:
 
 - **Qui fa classe** — la Cristina Colomé i el seu equip de professores. Fa més de 25 anys que l'escola és al mateix lloc de Sant Gervasi, al carrer de Craywinckel, 25.
 
-- **Què s'hi fa** — dotze disciplines i 56 classes cada setmana, des dels 3 anys fins als adults, repartides en tres sales.
+- **Què s'hi fa** — dotze disciplines i més de 50 classes cada setmana, des dels 3 anys fins als adults, repartides en tres sales.
 
 - **Quan** — tardes de dilluns a divendres, i barre al matí dilluns i dimecres. La graella sencera és a [horaris](/horaris/).
 
