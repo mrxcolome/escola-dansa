@@ -195,6 +195,8 @@ def posicions(d):
             if s and s[-1][0] != dates[-1]:
                 txt += f" · dada del {dia(s[-1][0])}"
             hist = "".join(f'<span class="hp">{dia(dt)} <b>{num(v)}</b></span>' for dt, v in s[:-1][-3:])
+            if s:
+                hist += f'<span class="hp ara">{dia(s[-1][0])} <b>{num(s[-1][1])}</b></span>'
             fl = ""
             if len(s) > 1:
                 dif = s[-2][1] - s[-1][1]
@@ -219,9 +221,9 @@ def posicions(d):
 <div class="barra">{barra}</div>
 <div class="llegenda"><span><i class="top"></i>top 3</span><span><i class="pag1"></i>1a pàgina</span><span><i class="pag2"></i>2a pàgina</span><span><i class="lluny"></i>més avall</span></div>
 <details class="plega" open><summary>veure les {len(totes)} cerques, amb les posicions anteriors</summary>
-<div class="taula-scroll"><table class="pt"><thead><tr><th>posició<br><small>a {dia(dates[-1])}</small></th><th>cerca</th><th>cerques/mes a Barcelona</th><th>a Google (28 dies)</th><th>abans</th></tr></thead><tbody>{"".join(grups)}</tbody></table></div>
+<div class="taula-scroll"><table class="pt"><thead><tr><th>posició<br><small>a {dia(dates[-1])}</small></th><th>cerca</th><th>cerques/mes a Barcelona</th><th>a Google (28 dies)</th><th>evolució</th></tr></thead><tbody>{"".join(grups)}</tbody></table></div>
 </details>
-<p class="nota"><strong>Per què aquestes cerques:</strong> de les {d.get("total_consultes", 485)} cerques per les quals Google ens ha ensenyat en els últims 28 dies, són les que faria una família o un alumne que busca escola o classes (s'han tret les del nom de l'escola i les que no hi tenen a veure). «Cops vista»: quantes vegades hem sortit en aquesta cerca. La posició és la mitjana de Search Console; La posició gran és la de la mesura més recent ({dia(dates[-1])}: Search Console dona les dades dels 28 dies que acaben aquell dia); a «abans» hi ha les posicions anteriors amb la seva data. <strong>Cerques/mes a Barcelona</strong>: quanta gent de Barcelona ciutat la busca cada mes (Planificador de paraules clau de Google Ads, {dia(d["volums_info"]["data"])}). Google només dona franges («10 - 100») si no hi ha cap anunci actiu.</p>
+<p class="nota"><strong>Per què aquestes cerques:</strong> de les {d.get("total_consultes", 485)} cerques per les quals Google ens ha ensenyat en els últims 28 dies, són les que faria una família o un alumne que busca escola o classes (s'han tret les del nom de l'escola i les que no hi tenen a veure). «Cops vista»: quantes vegades hem sortit en aquesta cerca. La posició és la mitjana de Search Console; La posició gran és la de la mesura més recent ({dia(dates[-1])}: Search Console dona les dades dels 28 dies que acaben aquell dia); a «evolució» hi ha les posicions de les mesures anteriors i, ressaltada, la més recent, cadascuna amb la seva data. <strong>Cerques/mes a Barcelona</strong>: quanta gent de Barcelona ciutat la busca cada mes (Planificador de paraules clau de Google Ads, {dia(d["volums_info"]["data"])}). Google només dona franges («10 - 100») si no hi ha cap anunci actiu.</p>
 {oportunitats(d)}"""
 
 
@@ -420,7 +422,7 @@ table{width:100%;border-collapse:separate;border-spacing:0;background:var(--pape
 .vol,.vist{color:var(--gris);white-space:nowrap}.pend{font-size:.7rem;color:#b9ad9e}
 .op td{padding:9px 12px}.op small{display:block;color:var(--gris);font-size:.7rem}.op-si{color:var(--top);font-weight:800}.op-no{color:var(--lluny);font-weight:800}.chip b{color:var(--granat)}
 .hist{white-space:nowrap}.hp{display:inline-block;font-size:.7rem;color:var(--gris);background:#0000000a;border-radius:6px;padding:1px 6px;margin-right:4px}
-.hp b{color:var(--tinta)}.fl{font-weight:800;font-size:.74rem;margin-left:4px}.puja{color:var(--top)}.baixa{color:var(--lluny)}.igual{color:var(--gris)}
+.hp b{color:var(--tinta)}.hp.ara{background:var(--tinta);color:#fff}.hp.ara b{color:#fff}.fl{font-weight:800;font-size:.74rem;margin-left:4px}.puja{color:var(--top)}.baixa{color:var(--lluny)}.igual{color:var(--gris)}
 .hb{display:grid;grid-template-columns:1fr 90px 30px;gap:8px;align-items:center;font-size:.78rem;margin:6px 0}
 .hb.gran{grid-template-columns:1fr 70px 26px}.hb-nom small{display:block;color:var(--gris);font-size:.68rem}
 .hb-bar{background:#0000000a;border-radius:100px;height:8px;overflow:hidden}.hb-bar i{display:block;height:100%;background:var(--granat);border-radius:100px}

@@ -72,24 +72,24 @@
   }
  ],
  "indexacio": {
-  "data": "2026-11-16",
-  "indexades": 133,
+  "data": "2026-12-10",
+  "indexades": 97,
   "motius": [
    [
     "redireccions (adreces velles: normal)",
-    46
+    78
    ],
    [
-    "no trobades (404), ja redirigides",
-    16
-   ],
-   [
-    "descobertes, sense indexar",
-    7
+    "no trobades (404), ja redirigides el 13-des",
+    20
    ],
    [
     "rastrejades, sense indexar",
-    4
+    10
+   ],
+   [
+    "descobertes, sense indexar",
+    3
    ],
    [
     "altres",
@@ -1143,12 +1143,12 @@
  "valoracio": {
   "google": {
    "be": [
-    "Google ens ensenya un 34 % més que a l'octubre (11,9 mil cops en 28 dies).",
-    "La posició mitjana millora: de 11,5 a 10,2."
+    "Google ens ensenya un 10 % més que el 22-nov (13,1 mil cops en 28 dies) i els clics es mantenen (213), tot i ser temporada baixa.",
+    "El claqué és l'entrada principal: 45 clics i gairebé 2.000 cops vist en 28 dies."
    ],
    "millorar": [
-    "Els clics baixen (243 → 208): sortim més, però a la gent no li ve de gust clicar. Cal que els títols i les descripcions convidin a entrar (fet el 22-nov; es veurà en 2-3 setmanes).",
-    "Les pàgines indexades baixen perquè Google ha descartat adreces velles que ja redirigeixen: és normal. Cal mirar les 7 «descobertes sense indexar»."
+    "La posició mitjana baixa una mica (10,2 → 11,2) perquè ara sortim per moltes més cerques en castellà on encara som lluny: no vol dir que hàgim perdut llocs en català.",
+    "Les pàgines indexades baixen (133 → 97) perquè Google descarta les adreces velles de WordPress. Les 20 que donaven 404 ja redirigeixen (13-des) i la validació nova és en curs."
    ]
   },
   "zones": {
@@ -1164,21 +1164,22 @@
   },
   "cerques": {
    "be": [
-    "13 de 35 cerques ja són a la 1a pàgina, sobretot les del claqué, la dansa oriental i les de l'escola en català.",
-    "El castellà general ha pujat molt des de l'octubre (de la posició 40-54 a la 18-27)."
+    "14 de 35 cerques ja són a la 1a pàgina: les de l'escola en català (2a-4a posició), el claqué, la dansa oriental, el jazz i «hip hop para niños».",
+    "En català, «escoles de dansa barcelona» puja a la 2a posició i «escola de dansa barcelona» a la 3a."
    ],
    "millorar": [
-    "De les cerques de famílies amb nens, només «hip hop para niños» és a la 1a pàgina (8). «clases de danza para niños en barcelona» és a la 27: és la prioritat per a la portada en castellà i /es/danza-infantil/.",
-    "Les cerques amb més gent a Barcelona (100-1.000 al mes) són «escuelas de baile barcelona», «academia de baile barcelona», «clases de baile barcelona» i «extraescolares barcelona», i en totes som a la 3a pàgina o més avall. En castellà la gent diu «baile» més que «danza»."
+    "En castellà amb «baile» hem baixat: «clases de baile barcelona» 26 → 43,5 i «escuelas de baile barcelona» 35 → 41. Els posts del gener (1-des) i del Trencanous (13-des) hi han d'ajudar; ho mesurarem a mitjan gener.",
+    "De les cerques de famílies amb nens, només «hip hop para niños» (8,5) és a la 1a pàgina. «clases de danza para niños en barcelona» és a la 28: continua sent la prioritat per a /es/danza-infantil/."
    ]
   },
   "ia": {
    "be": [
-    "Copilot (Bing) ens cita cada cop més: 135 cops en 3 mesos, sobretot els articles del blog en castellà."
+    "Copilot (Bing) ens cita cada cop més: 135 cops en 3 mesos, sobretot els articles del blog en castellà.",
+    "La IA de Bing ja ens descriu amb les dades de la web (12-des), i la Guia BCN ja diu «Titularitat: Privada» i té l'horari bo."
    ],
    "millorar": [
-    "La IA dona l'horari i els estils malament perquè llegeix fitxes antigues d'altres webs (Guia BCN de l'Ajuntament, GoAndance). Corregir-les és el que més ajudarà.",
-    "Una resposta ens diu «centre municipal»: ho treu de la Guia BCN."
+    "GoAndance encara diu flamenc, Pilates i 17-22 h: segon missatge enviat el 13-des.",
+    "Bing encara diu que el barre és a les 11 h (dada vella de la seva còpia de la web); s'anirà corregint sola."
    ]
   },
   "fitxa": {
