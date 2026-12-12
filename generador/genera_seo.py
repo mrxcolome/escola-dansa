@@ -192,6 +192,8 @@ def posicions(d):
             s = serie(c)
             p = s[-1][1] if s else None
             cls, txt = nivell(p)
+            if s and s[-1][0] != dates[-1]:
+                txt += f" · dada del {dia(s[-1][0])}"
             hist = "".join(f'<span class="hp">{dia(dt)} <b>{num(v)}</b></span>' for dt, v in s[:-1][-3:])
             fl = ""
             if len(s) > 1:
@@ -217,9 +219,9 @@ def posicions(d):
 <div class="barra">{barra}</div>
 <div class="llegenda"><span><i class="top"></i>top 3</span><span><i class="pag1"></i>1a pàgina</span><span><i class="pag2"></i>2a pàgina</span><span><i class="lluny"></i>més avall</span></div>
 <details class="plega" open><summary>veure les {len(totes)} cerques, amb les posicions anteriors</summary>
-<div class="taula-scroll"><table class="pt"><thead><tr><th>posició</th><th>cerca</th><th>cerques/mes a Barcelona</th><th>a Google (28 dies)</th><th>abans</th></tr></thead><tbody>{"".join(grups)}</tbody></table></div>
+<div class="taula-scroll"><table class="pt"><thead><tr><th>posició<br><small>a {dia(dates[-1])}</small></th><th>cerca</th><th>cerques/mes a Barcelona</th><th>a Google (28 dies)</th><th>abans</th></tr></thead><tbody>{"".join(grups)}</tbody></table></div>
 </details>
-<p class="nota"><strong>Per què aquestes cerques:</strong> de les {d.get("total_consultes", 485)} cerques per les quals Google ens ha ensenyat en els últims 28 dies, són les que faria una família o un alumne que busca escola o classes (s'han tret les del nom de l'escola i les que no hi tenen a veure). «Cops vista»: quantes vegades hem sortit en aquesta cerca. La posició és la mitjana de Search Console; a «abans» hi ha les posicions anteriors amb la data del dia que es van mirar. <strong>Cerques/mes a Barcelona</strong>: quanta gent de Barcelona ciutat la busca cada mes (Planificador de paraules clau de Google Ads, {dia(d["volums_info"]["data"])}). Google només dona franges («10 - 100») si no hi ha cap anunci actiu.</p>
+<p class="nota"><strong>Per què aquestes cerques:</strong> de les {d.get("total_consultes", 485)} cerques per les quals Google ens ha ensenyat en els últims 28 dies, són les que faria una família o un alumne que busca escola o classes (s'han tret les del nom de l'escola i les que no hi tenen a veure). «Cops vista»: quantes vegades hem sortit en aquesta cerca. La posició és la mitjana de Search Console; La posició gran és la de la mesura més recent ({dia(dates[-1])}: Search Console dona les dades dels 28 dies que acaben aquell dia); a «abans» hi ha les posicions anteriors amb la seva data. <strong>Cerques/mes a Barcelona</strong>: quanta gent de Barcelona ciutat la busca cada mes (Planificador de paraules clau de Google Ads, {dia(d["volums_info"]["data"])}). Google només dona franges («10 - 100») si no hi ha cap anunci actiu.</p>
 {oportunitats(d)}"""
 
 
