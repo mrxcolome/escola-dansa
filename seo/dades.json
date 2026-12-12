@@ -1,22 +1,22 @@
 {
  "_nota": "Dades del tauler /seo/ (el genera generador/genera_seo.py). Cada revisió afegeix una mesura amb la seva data. Les xifres de Search Console, Bing i la fitxa les aporta el Xavi (captures) o l'agent seo-escola.",
- "actualitzat": "2026-11-23",
+ "actualitzat": "2026-12-12",
  "toca_ara": [
   {
-   "qui": "Claude",
-   "que": "Quan Analytics rebi el primer «contacte» (1-2 dies), marcar-lo com a esdeveniment clau i afegir aquí els contactes per article"
+   "que": "GoAndance no ha corregit la fitxa (flamenc, Pilates, 17-22 h): tornar-los a escriure o reclamar la fitxa",
+   "qui": "Xavi"
   },
   {
-   "qui": "Claude",
-   "que": "A mitjan desembre, comprovar si la Guia BCN (petició BBR1659) i GoAndance ja tenen l'horari i els estils corregits (enviat el 23-nov) i si la IA ja ho diu bé"
+   "que": "Redirigir a les pàgines noves els posts vells de WordPress que Google veu com a 404 (modalitats, zumba, espanyol, formació escènica, iniciació, contemporani, clàssic, hip-hop…)",
+   "qui": "Claude"
   },
   {
-   "qui": "Claude",
-   "que": "Seguir la validació dels 404 de Search Console (iniciada el 22-nov; Google tarda fins a 2 setmanes): han de passar a «superada»"
+   "que": "Quan Analytics rebi el primer «contacte», marcar-lo com a esdeveniment clau i afegir aquí els contactes per article",
+   "qui": "Claude"
   },
   {
-   "qui": "Claude",
-   "que": "Mesurar d'aquí a 3-4 setmanes si pugen «clases de baile barcelona», «escuelas / academia de baile barcelona» i «clases de baile para adultos barcelona»"
+   "que": "A mitjan gener, mesurar si el post del gener (1-des) fa pujar «clases de baile barcelona» (ara 43,5) i «clases de baile para adultos barcelona» (10,6)",
+   "qui": "Claude"
   }
  ],
  "google": [
@@ -62,6 +62,13 @@
    "impressions": 11900,
    "posicio": 10.2,
    "indexades": 133
+  },
+  {
+   "data": "2026-12-10",
+   "clics": 213,
+   "impressions": 13100,
+   "posicio": 11.2,
+   "indexades": 97
   }
  ],
  "indexacio": {
@@ -416,6 +423,113 @@
     19,
     0
    ]
+  },
+  "2026-12-10": {
+   "escola de dansa": [
+    3.8,
+    98,
+    0
+   ],
+   "escola de dansa barcelona": [
+    3.1,
+    29,
+    1
+   ],
+   "escoles de dansa barcelona": [
+    2.0,
+    22,
+    1
+   ],
+   "escola dansa barcelona": [
+    19.4,
+    11,
+    0
+   ],
+   "dansa barcelona": [
+    17.2,
+    144,
+    0
+   ],
+   "escuela de danza barcelona": [
+    22.0,
+    56,
+    0
+   ],
+   "academia de danza barcelona": [
+    25.9,
+    29,
+    0
+   ],
+   "clases de danza barcelona": [
+    25.2,
+    40,
+    0
+   ],
+   "danza barcelona": [
+    28.2,
+    111,
+    0
+   ],
+   "clases de baile barcelona": [
+    43.5,
+    26,
+    0
+   ],
+   "escuelas de baile barcelona": [
+    40.9,
+    29,
+    0
+   ],
+   "academia de baile barcelona": [
+    47.2,
+    5,
+    0
+   ],
+   "clases de baile para adultos barcelona": [
+    10.6,
+    52,
+    0
+   ],
+   "clases de danza para niños en barcelona": [
+    27.8,
+    28,
+    0
+   ],
+   "escuela de baile para niños barcelona": [
+    22.2,
+    5,
+    0
+   ],
+   "escuela de baile infantil en barcelona": [
+    17.3,
+    33,
+    0
+   ],
+   "extraescolar de dansa": [
+    7.0,
+    3,
+    0
+   ],
+   "claqué": [
+    8.3,
+    755,
+    21
+   ],
+   "claque": [
+    10.1,
+    1177,
+    24
+   ],
+   "claqué baile": [
+    8.3,
+    276,
+    0
+   ],
+   "escola de dansa cristina colomé": [
+    1.2,
+    29,
+    13
+   ]
   }
  },
  "ia": {
@@ -464,7 +578,7 @@
    ]
   ],
   "que_diu": {
-   "data": "2026-11-22",
+   "data": "2026-12-12",
    "fets": [
     [
      "ens troba per «escola de dansa Sant Gervasi»",
@@ -477,17 +591,17 @@
     [
      "horari correcte",
      false,
-     "diu 17-21 h (Guia BCN) o 17-22 h (GoAndance) · correcció enviada el 23-nov"
+     "Guia BCN corregida (12-des: privada i horari bo); GoAndance encara diu 17-22 h"
     ],
     [
      "estils correctes",
      false,
-     "GoAndance hi posa flamenc i Pilates · correcció enviada el 23-nov"
+     "GoAndance encara hi posa flamenc i Pilates (12-des): cal tornar-los a escriure"
     ],
     [
      "escola privada (no «centre municipal»)",
-     false,
-     "una resposta ens diu «centre municipal» per la Guia BCN · correcció enviada el 23-nov"
+     true,
+     "la Guia BCN ja diu «Titularitat: Privada» (12-des)"
     ],
     [
      "surt per «claqué Barcelona»",
