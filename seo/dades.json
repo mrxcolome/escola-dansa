@@ -1,21 +1,25 @@
 {
  "_nota": "Dades del tauler /seo/ (el genera generador/genera_seo.py). Cada revisió afegeix una mesura amb la seva data. Les xifres de Search Console, Bing i la fitxa les aporta el Xavi (captures) o l'agent seo-escola.",
- "actualitzat": "2026-12-12",
+ "actualitzat": "2026-12-13",
  "toca_ara": [
   {
-   "que": "GoAndance: segon missatge enviat el 13-des (estils i horari reals, i demanar de gestionar la fitxa). Mirar a mitjan gener si l'han corregida",
+   "que": "Ressenyes noves que diguin per què venen («classes d'adults», «claqué», «ballet per a nens», «extraescolar»): és el que més ajuda a sortir al mapa fora dels 600 m. La Nina les demana per WhatsApp",
+   "qui": "Xavi"
+  },
+  {
+   "que": "Llegir les estadístiques de la fitxa de Google (quanta gent ens troba al mapa, trucades, «com arribar-hi») i posar-les a la secció 2: les d'ara són de l'agost",
    "qui": "Claude"
   },
   {
-   "que": "Search Console: comprovar a finals de desembre que la validació nova dels 404 (13-des) ha passat; les 20 adreces velles ja redirigeixen",
+   "que": "Repetir la graella del barri cada mes (la propera, a mitjan gener) per veure si les ressenyes i els posts ens fan pujar a Sarrià, Galvany i Gràcia",
    "qui": "Claude"
   },
   {
-   "que": "Quan Analytics rebi el primer «contacte», marcar-lo com a esdeveniment clau i afegir aquí els contactes per article",
+   "que": "GoAndance: segon missatge enviat el 13-des. Mirar a mitjan gener si han corregit la fitxa",
    "qui": "Claude"
   },
   {
-   "que": "A mitjan gener, mesurar si els posts del gener (1-des) i del Trencanous (13-des) fan pujar «clases de baile barcelona» (ara 43,5) i «clases de baile para adultos barcelona» (10,6)",
+   "que": "Search Console: a finals de desembre, comprovar que la validació nova dels 404 ha passat",
    "qui": "Claude"
   }
  ],
@@ -1356,6 +1360,130 @@
     "academia de danza cerca de mi",
     "100 - 1 mil"
    ]
+  ]
+ },
+ "barri": {
+  "data": "2026-12-13",
+  "com": "Google Maps, buscant la mateixa paraula des de 6 punts del barri (com qui ho busca al mòbil des de casa) i comptant en quina posició sortim a la llista. Els anuncis no compten.",
+  "punts": [
+   [
+    "escola",
+    "porta de l'escola",
+    "Craywinckel"
+   ],
+   [
+    "bonanova",
+    "la Bonanova",
+    "pl. Bonanova · 600 m"
+   ],
+   [
+    "putxet",
+    "el Putxet",
+    "pl. Putxet · 600 m"
+   ],
+   [
+    "sarria",
+    "Sarrià",
+    "pl. Sarrià · 1,5 km"
+   ],
+   [
+    "galvany",
+    "Sant Gervasi-Galvany",
+    "Muntaner · 1,5 km"
+   ],
+   [
+    "gracia",
+    "Gràcia",
+    "pl. del Sol · 1,6 km"
+   ]
+  ],
+  "cerques": [
+   {
+    "q": "escola de dansa",
+    "mapa": {
+     "escola": 3,
+     "bonanova": 3,
+     "putxet": 9,
+     "sarria": 18,
+     "galvany": 33,
+     "gracia": 35
+    },
+    "web": 2,
+    "ia": "no n'hi ha"
+   },
+   {
+    "q": "extraescolars dansa",
+    "mapa": {
+     "escola": 2,
+     "bonanova": 4,
+     "putxet": 9,
+     "sarria": 14,
+     "galvany": 16,
+     "gracia": 22
+    },
+    "web": 2,
+    "ia": "no n'hi ha"
+   },
+   {
+    "q": "ballet nens",
+    "mapa": {
+     "escola": 5,
+     "bonanova": 6,
+     "putxet": 9,
+     "sarria": 20,
+     "galvany": 22,
+     "gracia": 26
+    },
+    "web": 8,
+    "ia": "no n'hi ha"
+   },
+   {
+    "q": "escuela de baile",
+    "mapa": {
+     "escola": 8,
+     "bonanova": 14,
+     "putxet": 19,
+     "sarria": 29,
+     "galvany": 47,
+     "gracia": 52
+    },
+    "web": 0,
+    "ia": "no ens cita"
+   },
+   {
+    "q": "academia de baile",
+    "mapa": {
+     "escola": 8,
+     "bonanova": 14,
+     "putxet": 18,
+     "sarria": 27,
+     "galvany": 49,
+     "gracia": 54
+    },
+    "web": 0,
+    "ia": "no ens cita"
+   },
+   {
+    "q": "clases de baile adultos",
+    "mapa": {
+     "escola": 23,
+     "bonanova": 21,
+     "putxet": 27,
+     "sarria": 34,
+     "galvany": 57,
+     "gracia": 0
+    },
+    "web": 0,
+    "ia": "no ens cita"
+   }
+  ],
+  "be": [
+   "Per a famílies del costat (fins a uns 600 m: la Bonanova, el Putxet) sortim entre els primers del mapa amb «escola de dansa», «extraescolars dansa» i «ballet nens».",
+   "Des de l'escola, als resultats normals de Google sortim 2ns per «escola de dansa» i «extraescolars dansa»."
+  ],
+  "millorar": [
+   "A 1,5 km ja caiem molt: des de Sarrià, Galvany o Gràcia sortim del 14 al 35 per les mateixes cerques. Allà Google ensenya escoles més properes o amb més ressenyes.",
+   "Per a adults («clases de baile adultos») no sortim ni des de la porta (23a posició), i amb «escuela/academia de baile» som 8ns des de l'escola i molt avall a la resta. Les ressenyes que esmentin «adults», «classes de ball», «claqué» o «heels» hi ajudarien."
   ]
  }
 }

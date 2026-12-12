@@ -407,6 +407,7 @@ table{width:100%;border-collapse:separate;border-spacing:0;background:var(--pape
 .r b{display:block;font-size:2rem;font-weight:800;line-height:1.1}.r b small{font-size:1rem;color:var(--gris)}.r span{font-size:.76rem;color:var(--gris)}
 .r.pag1 b{color:var(--pag1)}.r.lluny b{color:var(--lluny)}
 .barra{display:flex;height:12px;border-radius:100px;overflow:hidden;margin:12px 0 8px;gap:2px}
+.bt{width:100%;border-collapse:collapse;font-size:.85rem}.bt th{font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--gris);text-align:center;padding:6px 4px;font-weight:700}.bt th small{display:block;text-transform:none;letter-spacing:0;font-weight:500}.bt td{border-top:1px solid var(--vora);padding:8px 4px;text-align:center}.bt td.cerca{text-align:left}.bc{display:inline-block;min-width:2.4em;padding:3px 6px;border-radius:8px;font-weight:800;color:#fff}.bc.top{background:var(--top)}.bc.pag1{background:var(--pag1)}.bc.pag2{background:var(--pag2)}.bc.lluny{background:var(--lluny)}.bc.cap{background:#0000001a;color:var(--gris);font-weight:600;font-size:.72rem}.bw{font-size:.78rem;color:var(--gris)}.fons{background:#0000000a;border-radius:14px;padding:14px 18px;margin:34px 0 0}.fons p{margin:.3em 0 0;font-size:.9rem;color:var(--gris)}
 .seg.top{background:var(--top)}.seg.pag1{background:var(--pag1)}.seg.pag2{background:var(--pag2)}.seg.lluny{background:var(--lluny)}.seg.cap{background:var(--cap)}
 .llegenda{display:flex;flex-wrap:wrap;gap:14px;font-size:.74rem;color:var(--gris)}
 .llegenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
@@ -452,6 +453,28 @@ a{color:var(--granat)}
 """
 
 
+def barri(d):
+    b = d["barri"]
+
+    def cls(p):
+        if not p:
+            return "cap", "no surt"
+        return ("top" if p <= 3 else "pag1" if p <= 10 else "pag2" if p <= 20 else "lluny"), str(p)
+    cap = "".join(f'<th>{esc(n)}<small>{esc(l)}</small></th>' for _, n, l in b["punts"])
+    files = []
+    for c in b["cerques"]:
+        cel = ""
+        for k, _, _ in b["punts"]:
+            k2, t = cls(c["mapa"].get(k))
+            cel += f'<td><span class="bc {k2}">{t}</span></td>'
+        w = c.get("web")
+        files.append(f'<tr><td class="cerca"><strong>{esc(c["q"])}</strong></td>{cel}'
+                     f'<td class="bw">{(str(w) + "a") if w else "no surt"}</td><td class="bw">{esc(c.get("ia") or "")}</td></tr>')
+    return f"""<div class="taula-scroll"><table class="bt"><thead><tr><th>cerca</th>{cap}<th>Google normal<small>des de l'escola</small></th><th>resum IA<small>des de l'escola</small></th></tr></thead><tbody>{"".join(files)}</tbody></table></div>
+<div class="llegenda"><span><i class="top"></i>1r-3r: surt a la vista inicial</span><span><i class="pag1"></i>4t-10è</span><span><i class="pag2"></i>11è-20è</span><span><i class="lluny"></i>més avall</span></div>
+<p class="nota">Revisat el {dia(b["data"])}. {esc(b["com"])} Al mapa del cercador normal Google només ensenya els 3 primers: per això el verd és el que compta. Cada persona ho pot veure una mica diferent.</p>"""
+
+
 def main():
     d = json.load(io.open(DADES, encoding="utf-8"))
     v = d["valoracio"]
@@ -463,43 +486,50 @@ def main():
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
 <style>{CSS}</style></head><body><main>
-<span class="eti">tauler de visibilitat · Google, IA i fitxa</span>
+<span class="eti">tauler de visibilitat · el barri, Google, IA i fitxa</span>
 <h1>com ens troben<em>.</em></h1>
 <p class="sub">Actualitzat el {dia(d["actualitzat"])} {d["actualitzat"][:4]}. Cada fletxa compara amb la mesura anterior, i cada gràfica porta la data de cada mesura.</p>
 
 <div class="toca"><div class="k-nom">què toca ara</div><ol>{toca}</ol></div>
 
-<h2><span class="n">1</span>Google en xifres</h2>
-<p class="intro">Dades de Search Console: quants cops sortim a Google, quanta gent hi clica i a quina posició sortim de mitjana.</p>
-{kpis(d["google"])}
-{valoracio(v["google"])}
+<h2><span class="n">1</span>el barri: ens troben les famílies de prop?</h2>
+<p class="intro">El que compta per a l'escola: quan algú de Sant Gervasi, Sarrià, el Putxet, la Bonanova o Gràcia busca una escola de dansa al mòbil, li surt la nostra? Posició al mapa de Google des de 6 punts del voltant.</p>
+{barri(d)}
+{valoracio(d["barri"])}
 
-<h2><span class="n">2</span>què veu qui ens busca: mapa, IA i resultats</h2>
-<p class="intro">Quan algú busca «escola de dansa» o «extraescolar», Google ensenya tres zones. Per a les cerques més importants, mirem si sortim a cadascuna i en quina posició.</p>
-{zones(d)}
-{valoracio(v["zones"])}
-
-<h2><span class="n">3</span>a quina posició sortim per a cada cerca</h2>
-<p class="intro">Les cerques que fan les famílies i els alumnes, ordenades per tema. L'objectiu és que totes siguin a la 1a pàgina (posició 1 a 10).</p>
-{posicions(d)}
-{valoracio(v["cerques"])}
-
-<h2><span class="n">4</span>la IA ens coneix?</h2>
-<p class="intro">ChatGPT, Copilot, Perplexity i el resum amb IA de Google responen amb el que llegeixen de la nostra web i de fitxes d'altres webs (directoris, l'Ajuntament…).</p>
-{ia(d)}
-{valoracio(v["ia"])}
-
-<h2><span class="n">5</span>fitxa de Google i ressenyes</h2>
+<h2><span class="n">2</span>fitxa de Google i ressenyes</h2>
 <p class="intro">La fitxa és el que surt al mapa: nota, opinions, fotos, horari i botons per trucar o arribar.</p>
 {fitxa(d)}
 {valoracio(v["fitxa"])}
 
-<h2><span class="n">6</span>blog: quina gent porta cada article</h2>
+<h2><span class="n">3</span>què veu qui ens busca: mapa, IA i resultats</h2>
+<p class="intro">Quan algú busca «escola de dansa» o «extraescolar», Google ensenya tres zones. Per a les cerques més importants, mirem si sortim a cadascuna i en quina posició.</p>
+{zones(d)}
+{valoracio(v["zones"])}
+
+<h2><span class="n">4</span>blog: quina gent porta cada article</h2>
 <p class="intro">El que importa no és quants articles fem, sinó quanta gent porten i si aquesta gent acaba contactant.</p>
 {blog(d)}
 {valoracio(v["blog"])}
 
-<h2><span class="n">7</span>salut tècnica</h2>
+<h2><span class="n">5</span>la IA ens coneix?</h2>
+<p class="intro">ChatGPT, Copilot, Perplexity i el resum amb IA de Google responen amb el que llegeixen de la nostra web i de fitxes d'altres webs (directoris, l'Ajuntament…).</p>
+{ia(d)}
+{valoracio(v["ia"])}
+
+<div class="fons"><div class="k-nom">dades de fons</div><p>Les seccions següents són de Search Console: barregen totes les persones que ens han vist a Google en 28 dies, siguin del barri, de la resta de Barcelona o de fora. Serveixen per veure tendències (el blog, el claqué), no per saber si ens troben les famílies de prop: això és la secció 1.</p></div>
+
+<h2><span class="n">6</span>Google en xifres</h2>
+<p class="intro">Dades de Search Console: quants cops sortim a Google, quanta gent hi clica i a quina posició sortim de mitjana.</p>
+{kpis(d["google"])}
+{valoracio(v["google"])}
+
+<h2><span class="n">7</span>a quina posició sortim per a cada cerca</h2>
+<p class="intro">Les cerques que fan les famílies i els alumnes, ordenades per tema. L'objectiu és que totes siguin a la 1a pàgina (posició 1 a 10).</p>
+{posicions(d)}
+{valoracio(v["cerques"])}
+
+<h2><span class="n">8</span>salut tècnica</h2>
 <p class="intro">Si tot és verd, Google i la IA poden llegir bé la web.</p>
 {salut(d)}
 {valoracio(v["tecnic"])}
