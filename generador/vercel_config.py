@@ -21,7 +21,7 @@ REDIRECCIONS = [
     (r"horaris/(?!index\.(?:html|md)$).+", "/horaris/"),
     # articles del blog amb destí millor que la home
     (r"blog/classes-de-dansa-per-als-mes-petits/?", "/dansa-infantil/"),
-    (r"blog/modalitats-de-dansa-a-lescola-de-dansa-cristina-colome/?", "/#activitats"),
+    (r"blog/modalitats-de-dansa-a-lescola-de-dansa-cristina-colome(?:/.*)?", "/#activitats"),
     (r"blog/guia-dels-millors-maillots-de-dansa-i-on-comprar-los/?", "/ballet-classic/"),
     (r"blog/escola-de-dansa-cristina-colome/?", "/#escola"),
     (r"blog/beneficis-de-la-dansa-per-a-la-salut-fisica-i-mental/?", "/dansa-adults/"),
@@ -58,6 +58,10 @@ REDIRECCIONS = [
     # portades velles del lloc estàtic
     (r"(?:default\.htm|index\.html)/?", "/"),
     # document intern reanomenat (Tramoia -> Backstage)
+    (r"elementor-[0-9]+(?:/.*)?", "/"),
+    (r"blog/curs-de-formacio-escenica-a-barcelona-[^/]*(?:/.*)?", "/formacio-escenica/"),
+    (r"blog/dansa-espanyola-a-barcelona-[^/]*(?:/.*)?", "/ball-espanyol/"),
+    (r"blog/zumba-dance-a-barcelona-[^/]*(?:/.*)?", "/fit-dance/"),
     (r"tramoia(?:/.*)?", "/backstage/"),
 ]
 

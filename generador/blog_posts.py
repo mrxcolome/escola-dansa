@@ -3129,6 +3129,122 @@ POSTS = [
              "Este curso, un día a la semana cuesta ⟦m45.1⟧ €/mes en las clases de 45 minutos y ⟦m60.1⟧ €/mes en las de 1 hora. Los alumnos nuevos pagan también una matrícula de ⟦nova⟧ €. La primera clase es gratuita."),
         ],
     },
+    {
+        "slug": "el-trencanous-ballet-de-nadal",
+        "slug_es": "el-cascanueces-ballet-de-navidad",
+        "categoria": "famílies",
+        "categoria_es": "familias",
+        "data": "2026-12-13",
+        "data_ca": "13 de desembre de 2026",
+        "data_es": "13 de diciembre de 2026",
+        "minuts": 5,
+        "nom_wa": "dansa",
+        "nom_wa_es": "baile",
+        "og": "blog-trencanous.jpg",
+        "img": "blog-trencanous.jpg",
+        "img_alt": "La recepció de l'escola per Nadal: un trencanous de fusta sobre el taulell, una garlanda de pi amb llumetes i, a la paret, el suro amb la graella de classes de colors",
+        "img_alt_es": "La recepción de la escuela en Navidad: un cascanueces de madera sobre el mostrador, una guirnalda de pino con lucecitas y, en la pared, el corcho con el horario de clases de colores",
+        "related_pagines": ["ballet-classic", "dansa-infantil", "ball-espanyol"],
+        "related_posts": ["examens-rad-ballet", "musica-a-les-classes", "ballar-en-familia"],
+        "title": "el trencanous, el ballet de nadal · cristina colomé",
+        "desc": "Què explica El Trencanous, qui el va crear, quines danses té i per què es balla cada Nadal. I què hi descobreix un nen o una nena que fa ballet.",
+        "h1": "el trencanous: per què és el ballet de Nadal",
+        "excerpt": "La nit de Nadal, una joguina que cobra vida i un viatge al país dels dolços. T'expliquem la història d'El Trencanous i per què és el ballet que més es balla al desembre.",
+        "intro": "Cada desembre, als teatres de mig món, s'aixeca el teló amb la mateixa història: una nena, un trencanous de fusta i una nit de Nadal màgica. El Trencanous és, per a molts nens i nenes, el primer ballet que veuen, i per a molts ballarins, el primer que ballen dalt d'un escenari. T'expliquem d'on ve i què s'hi pot mirar.",
+        "cos": """
+<h2>la història, en poques línies</h2>
+<p>És la nit de Nadal a casa de la família Stahlbaum. Entre els convidats hi ha el padrí Drosselmeyer, un home misteriós que fabrica joguines, i que regala a la petita <strong>Clara</strong> un trencanous de fusta amb forma de soldat. A mitjanit, quan tothom dorm, l'arbre creix, les joguines cobren vida i el Trencanous lidera els soldadets en una batalla contra el <strong>Rei dels Ratolins</strong>. Clara l'ajuda a guanyar i el Trencanous es converteix en un príncep, que se l'endú en un viatge per un bosc nevat fins al <strong>país dels dolços</strong>, on la reben amb una festa de danses.</p>
+
+<h2>qui el va crear</h2>
+<p>La música és de <strong>Piotr Ilitx Txaikovski</strong>, el mateix compositor d'<em>El llac dels cignes</em> i <em>La bella dorment</em>. La coreografia original la van fer <strong>Marius Petipa</strong> i <strong>Lev Ivanov</strong>, i el ballet es va estrenar el 1892 al Teatre Mariinski de Sant Petersburg. La història ve d'un conte d'E. T. A. Hoffmann, en la versió més dolça que en va fer Alexandre Dumas.</p>
+<p>Curiosament, l'estrena no va ser un gran èxit. La fama de Nadal li va arribar molts anys després, sobretot als Estats Units, a partir de les versions de mitjan segle XX. Avui és el ballet que més es representa al món, i moltes companyies el programen cada desembre.</p>
+
+<h2>les danses que segur que coneixes</h2>
+<p>Encara que no hagis vist mai el ballet, n'has sentit la música en anuncis, pel·lícules i nadales. Algunes peces que val la pena reconèixer:</p>
+<ul>
+<li><strong>La dansa de la Fada de Sucre</strong>: la música amb aquell so de campanetes, que fa un instrument que llavors era nou, la celesta. És un dels solos més delicats del repertori clàssic.</li>
+<li><strong>El vals dels flocs de neu</strong>: un grup de ballarines que s'arremolinen com la neu que cau. Moltes escoles i companyies el ballen amb alumnes joves.</li>
+<li><strong>El vals de les flors</strong>: potser la música més coneguda de tot el ballet.</li>
+<li><strong>Les danses del país dels dolços</strong>: la xocolata (dansa espanyola), el cafè (àrab), el te (xinesa), el trepak (russa) i els pastorets de massapà. Són <strong>danses de caràcter</strong>: cadascuna mostra un estil diferent, amb un ritme i una manera de moure els braços propis.</li>
+</ul>
+
+<h2>què hi descobreix un nen o una nena que fa ballet</h2>
+<p>Veure El Trencanous quan ja fas classe és tot un altre espectacle. De sobte reconeixes les posicions, els salts i els girs que treballes a la barra, i entens per què la professora insisteix tant en els peus o en els braços. Algunes coses en què es pot fixar:</p>
+<ul>
+<li><strong>La tècnica clàssica</strong> en estat pur: els passos que es treballen a les classes de <a href="/ballet-classic/">ballet clàssic</a>, de les posicions bàsiques a les puntes. Si us pregunteu quan arriben les puntes, ho expliquem a <a href="/blog/a-quina-edat-puntes-ballet/">a quina edat es posen les puntes</a>.</li>
+<li><strong>La música que mana</strong>: cada pas va amb la música, i Txaikovski la va escriure pensant en la dansa. És el que treballem quan parlem de <a href="/blog/musica-a-les-classes/">la música a les classes</a>.</li>
+<li><strong>Les danses de caràcter</strong>: la dansa espanyola del segon acte té molt a veure amb el que es fa a <a href="/ball-espanyol/">ball espanyol</a>: braceig, actitud i ritme.</li>
+<li><strong>Els nens i nenes a l'escenari</strong>: en moltes versions, els convidats de la festa i els soldadets els ballen alumnes d'escola de dansa. És una manera de veure que el ballet també és cosa de criatures.</li>
+</ul>
+
+<h2>com gaudir-lo en família aquest Nadal</h2>
+<ul>
+<li><strong>Escolteu-lo a casa</strong>: poseu la suite d'El Trencanous mentre guarniu l'arbre i proveu d'endevinar quina dansa és cada peça. Als més petits els encanta moure's com flocs de neu o com soldadets.</li>
+<li><strong>Mireu-lo</strong>: aquests dies hi ha funcions en molts teatres i cinemes, i també versions gravades de grans companyies. Per als petits, el primer acte és el més fàcil de seguir.</li>
+<li><strong>Expliqueu la història abans</strong>: el ballet no té paraules, i saber què passarà ajuda a no perdre el fil.</li>
+</ul>
+<p>Si després del Trencanous a casa algú vol provar-ho, al gener es pot començar: hi ha grups d'<a href="/dansa-infantil/">iniciació a la dansa</a> des dels 3 anys i de clàssic per a totes les edats, també adults, i <a href="/blog/classe-de-prova-gratuita/">la primera classe és gratuïta</a>. Mireu els grups a <a href="/horaris/">horaris</a> i escriviu-nos per WhatsApp per reservar-la.</p>
+""",
+        "faqs": [
+            ("de què va El Trencanous?",
+             "Explica la nit de Nadal de la Clara, que rep de regal un trencanous de fusta. A mitjanit les joguines cobren vida, el Trencanous venç el Rei dels Ratolins, es converteix en príncep i porta la Clara al país dels dolços, on la reben amb danses."),
+            ("qui va compondre la música d'El Trencanous?",
+             "Piotr Ilitx Txaikovski. La coreografia original és de Marius Petipa i Lev Ivanov, i es va estrenar el 1892 al Teatre Mariinski de Sant Petersburg."),
+            ("per què El Trencanous es balla per Nadal?",
+             "Perquè la història passa la nit de Nadal. La tradició de programar-lo cada desembre es va estendre sobretot a partir de mitjan segle XX, i avui és el ballet que més es representa al món."),
+            ("a partir de quina edat es pot veure El Trencanous?",
+             "Molts nens i nenes el gaudeixen a partir dels 4 o 5 anys, sobretot si abans els expliqueu la història. Per als més petits, el primer acte és el més fàcil de seguir."),
+        ],
+        "title_es": "el cascanueces, el ballet de navidad · cristina colomé",
+        "desc_es": "Qué cuenta El Cascanueces, quién lo creó, qué danzas tiene y por qué se baila cada Navidad. Y qué descubre en él un niño o una niña que hace ballet.",
+        "h1_es": "el cascanueces: por qué es el ballet de Navidad",
+        "excerpt_es": "La noche de Navidad, un juguete que cobra vida y un viaje al país de los dulces. Te contamos la historia de El Cascanueces y por qué es el ballet que más se baila en diciembre.",
+        "intro_es": "Cada diciembre, en los teatros de medio mundo, se levanta el telón con la misma historia: una niña, un cascanueces de madera y una noche de Navidad mágica. El Cascanueces es, para muchos niños y niñas, el primer ballet que ven, y para muchos bailarines, el primero que bailan sobre un escenario. Te contamos de dónde viene y qué se puede mirar en él.",
+        "cos_es": """
+<h2>la historia, en pocas líneas</h2>
+<p>Es la noche de Navidad en casa de la familia Stahlbaum. Entre los invitados está el padrino Drosselmeyer, un hombre misterioso que fabrica juguetes, y que regala a la pequeña <strong>Clara</strong> un cascanueces de madera con forma de soldado. A medianoche, cuando todos duermen, el árbol crece, los juguetes cobran vida y el Cascanueces lidera a los soldaditos en una batalla contra el <strong>Rey de los Ratones</strong>. Clara le ayuda a ganar y el Cascanueces se convierte en un príncipe, que se la lleva de viaje por un bosque nevado hasta el <strong>país de los dulces</strong>, donde la reciben con una fiesta de danzas.</p>
+
+<h2>quién lo creó</h2>
+<p>La música es de <strong>Piotr Ilich Chaikovski</strong>, el mismo compositor de <em>El lago de los cisnes</em> y <em>La bella durmiente</em>. La coreografía original la hicieron <strong>Marius Petipa</strong> y <strong>Lev Ivanov</strong>, y el ballet se estrenó en 1892 en el Teatro Mariinski de San Petersburgo. La historia viene de un cuento de E. T. A. Hoffmann, en la versión más dulce que hizo Alejandro Dumas.</p>
+<p>Curiosamente, el estreno no fue un gran éxito. La fama navideña le llegó muchos años después, sobre todo en Estados Unidos, a partir de las versiones de mediados del siglo XX. Hoy es el ballet que más se representa en el mundo, y muchas compañías lo programan cada diciembre.</p>
+
+<h2>las danzas que seguro que conoces</h2>
+<p>Aunque no hayas visto nunca el ballet, has oído su música en anuncios, películas y villancicos. Algunas piezas que vale la pena reconocer:</p>
+<ul>
+<li><strong>La danza del Hada de Azúcar</strong>: la música con ese sonido de campanitas, que hace un instrumento que entonces era nuevo, la celesta. Es uno de los solos más delicados del repertorio clásico.</li>
+<li><strong>El vals de los copos de nieve</strong>: un grupo de bailarinas que se arremolinan como la nieve que cae. Muchas escuelas y compañías lo bailan con alumnos jóvenes.</li>
+<li><strong>El vals de las flores</strong>: quizá la música más conocida de todo el ballet.</li>
+<li><strong>Las danzas del país de los dulces</strong>: el chocolate (danza española), el café (árabe), el té (china), el trepak (rusa) y los pastorcillos de mazapán. Son <strong>danzas de carácter</strong>: cada una muestra un estilo distinto, con un ritmo y una manera de mover los brazos propios.</li>
+</ul>
+
+<h2>qué descubre un niño o una niña que hace ballet</h2>
+<p>Ver El Cascanueces cuando ya vas a clase es otro espectáculo. De repente reconoces las posiciones, los saltos y los giros que trabajas en la barra, y entiendes por qué la profesora insiste tanto en los pies o en los brazos. Algunas cosas en las que fijarse:</p>
+<ul>
+<li><strong>La técnica clásica</strong> en estado puro: los pasos que se trabajan en las clases de <a href="/es/ballet-clasico/">ballet clásico</a>, de las posiciones básicas a las puntas. Si os preguntáis cuándo llegan las puntas, lo explicamos en <a href="/es/blog/a-que-edad-puntas-ballet/">a qué edad se ponen las puntas</a>.</li>
+<li><strong>La música manda</strong>: cada paso va con la música, y Chaikovski la escribió pensando en la danza. Es lo que trabajamos cuando hablamos de <a href="/es/blog/musica-en-las-clases/">la música en las clases</a>.</li>
+<li><strong>Las danzas de carácter</strong>: la danza española del segundo acto tiene mucho que ver con lo que se hace en <a href="/es/baile-espanol/">baile español</a>: braceo, actitud y ritmo.</li>
+<li><strong>Los niños y niñas en el escenario</strong>: en muchas versiones, los invitados de la fiesta y los soldaditos los bailan alumnos de escuela de danza. Es una manera de ver que el ballet también es cosa de niños.</li>
+</ul>
+
+<h2>cómo disfrutarlo en familia esta Navidad</h2>
+<ul>
+<li><strong>Escuchadlo en casa</strong>: poned la suite de El Cascanueces mientras decoráis el árbol y probad a adivinar qué danza es cada pieza. A los más pequeños les encanta moverse como copos de nieve o como soldaditos.</li>
+<li><strong>Miradlo</strong>: estos días hay funciones en muchos teatros y cines, y también versiones grabadas de grandes compañías. Para los pequeños, el primer acto es el más fácil de seguir.</li>
+<li><strong>Contad la historia antes</strong>: el ballet no tiene palabras, y saber qué pasará ayuda a no perder el hilo.</li>
+</ul>
+<p>Si después del Cascanueces en casa alguien quiere probarlo, en enero se puede empezar: hay grupos de <a href="/es/danza-infantil/">iniciación a la danza</a> desde los 3 años y de clásico para todas las edades, también adultos, y <a href="/es/blog/clase-de-prueba-gratuita/">la primera clase es gratuita</a>. Mirad los grupos en <a href="/es/horarios/">horarios</a> y escribidnos por WhatsApp para reservarla.</p>
+""",
+        "faqs_es": [
+            ("¿de qué va El Cascanueces?",
+             "Cuenta la noche de Navidad de Clara, que recibe de regalo un cascanueces de madera. A medianoche los juguetes cobran vida, el Cascanueces vence al Rey de los Ratones, se convierte en príncipe y lleva a Clara al país de los dulces, donde la reciben con danzas."),
+            ("¿quién compuso la música de El Cascanueces?",
+             "Piotr Ilich Chaikovski. La coreografía original es de Marius Petipa y Lev Ivanov, y se estrenó en 1892 en el Teatro Mariinski de San Petersburgo."),
+            ("¿por qué El Cascanueces se baila en Navidad?",
+             "Porque la historia sucede la noche de Navidad. La tradición de programarlo cada diciembre se extendió sobre todo a partir de mediados del siglo XX, y hoy es el ballet que más se representa en el mundo."),
+            ("¿a partir de qué edad se puede ver El Cascanueces?",
+             "Muchos niños y niñas lo disfrutan a partir de los 4 o 5 años, sobre todo si antes les contáis la historia. Para los más pequeños, el primer acto es el más fácil de seguir."),
+        ],
+    },
 ]
 
 

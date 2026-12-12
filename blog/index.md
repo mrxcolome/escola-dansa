@@ -1,5 +1,6 @@
 # blog · consells de dansa i vida d’escola
 
+- [El trencanous: per què és el ballet de Nadal](https://escoladansa.com/blog/el-trencanous-ballet-de-nadal/) — La nit de Nadal, una joguina que cobra vida i un viatge al país dels dolços. T'expliquem la història d'El Trencanous i per què és el ballet que més es balla al desembre.
 - [Quin estil de dansa triar per començar al gener](https://escoladansa.com/blog/quin-estil-de-dansa-triar-gener/) — Gener és un bon moment per començar a ballar. Et presentem tots els estils de l'escola, per a nens, joves i adults, perquè triïs el teu.
 - [Regalar dansa per Nadal](https://escoladansa.com/blog/regalar-dansa-per-nadal/) — Un regal que no ocupa lloc a l'armari: com regalar classes de dansa a un fill, a una filla o a un adult, i començar al gener.
 - [Extraescolar de dansa: guia per a famílies](https://escoladansa.com/blog/extraescolar-de-dansa/) — Des de quina edat, a l'escola o en una escola de dansa, quants dies a la setmana, horaris, preus i com començar, fins i tot amb el curs començat.
