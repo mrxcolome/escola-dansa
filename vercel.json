@@ -68,7 +68,7 @@
       "statusCode": 301
     },
     {
-      "source": "/:cami(blog/modalitats-de-dansa-a-lescola-de-dansa-cristina-colome/?)",
+      "source": "/:cami(blog/modalitats-de-dansa-a-lescola-de-dansa-cristina-colome(?:/.*)?)",
       "destination": "/#activitats",
       "statusCode": 301
     },
@@ -220,6 +220,26 @@
     {
       "source": "/:cami((?:default\\.htm|index\\.html)/?)",
       "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:cami(elementor-[0-9]+(?:/.*)?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:cami(blog/curs-de-formacio-escenica-a-barcelona-[^/]*(?:/.*)?)",
+      "destination": "/formacio-escenica/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:cami(blog/dansa-espanyola-a-barcelona-[^/]*(?:/.*)?)",
+      "destination": "/ball-espanyol/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:cami(blog/zumba-dance-a-barcelona-[^/]*(?:/.*)?)",
+      "destination": "/fit-dance/",
       "statusCode": 301
     },
     {
