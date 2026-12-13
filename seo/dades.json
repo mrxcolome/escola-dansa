@@ -7,11 +7,11 @@
    "qui": "Xavi"
   },
   {
-   "que": "Llegir les estadístiques de la fitxa de Google (quanta gent ens troba al mapa, trucades, «com arribar-hi») i posar-les a la secció 2: les d'ara són de l'agost",
+   "que": "Repetir la graella del barri cada mes (la propera, a mitjan gener) per veure si les ressenyes i els posts ens fan pujar a Sarrià, Galvany i Gràcia",
    "qui": "Claude"
   },
   {
-   "que": "Repetir la graella del barri cada mes (la propera, a mitjan gener) per veure si les ressenyes i els posts ens fan pujar a Sarrià, Galvany i Gràcia",
+   "que": "Tornar a llegir les estadístiques de la fitxa a principis de gener (desembre complet) i comparar-les amb el novembre",
    "qui": "Claude"
   },
   {
@@ -734,11 +734,174 @@
    ]
   ],
   "interaccions": {
-   "periode": "agost",
-   "vistes": 389,
-   "web": 80,
-   "com_arribar": 68,
-   "trucades": 11
+   "llegit": "2026-12-13",
+   "periode": "jul-des 2026",
+   "vistes": 2766,
+   "cerques": 175,
+   "on": [
+    [
+     "Google Maps al mòbil",
+     1097
+    ],
+    [
+     "Google al mòbil",
+     1014
+    ],
+    [
+     "Google a l'ordinador",
+     447
+    ],
+    [
+     "Google Maps a l'ordinador",
+     208
+    ]
+   ],
+   "termes": [
+    [
+     "el nom de l'escola i l'adreça",
+     156
+    ],
+    [
+     "«escola»",
+     19
+    ],
+    [
+     "altres (menys de 15 cadascun)",
+     0
+    ]
+   ],
+   "mesos": {
+    "total": [
+     [
+      "2026-07-01",
+      90
+     ],
+     [
+      "2026-08-01",
+      159
+     ],
+     [
+      "2026-09-01",
+      362
+     ],
+     [
+      "2026-10-01",
+      249
+     ],
+     [
+      "2026-11-01",
+      231
+     ],
+     [
+      "2026-12-01",
+      39
+     ]
+    ],
+    "com_arribar": [
+     [
+      "2026-07-01",
+      40
+     ],
+     [
+      "2026-08-01",
+      68
+     ],
+     [
+      "2026-09-01",
+      141
+     ],
+     [
+      "2026-10-01",
+      146
+     ],
+     [
+      "2026-11-01",
+      136
+     ],
+     [
+      "2026-12-01",
+      22
+     ]
+    ],
+    "trucades": [
+     [
+      "2026-07-01",
+      7
+     ],
+     [
+      "2026-08-01",
+      11
+     ],
+     [
+      "2026-09-01",
+      44
+     ],
+     [
+      "2026-10-01",
+      19
+     ],
+     [
+      "2026-11-01",
+      12
+     ],
+     [
+      "2026-12-01",
+      8
+     ]
+    ],
+    "web": [
+     [
+      "2026-07-01",
+      43
+     ],
+     [
+      "2026-08-01",
+      80
+     ],
+     [
+      "2026-09-01",
+      173
+     ],
+     [
+      "2026-10-01",
+      79
+     ],
+     [
+      "2026-11-01",
+      72
+     ],
+     [
+      "2026-12-01",
+      9
+     ]
+    ],
+    "xat": [
+     [
+      "2026-07-01",
+      0
+     ],
+     [
+      "2026-08-01",
+      0
+     ],
+     [
+      "2026-09-01",
+      4
+     ],
+     [
+      "2026-10-01",
+      5
+     ],
+     [
+      "2026-11-01",
+      11
+     ],
+     [
+      "2026-12-01",
+      0
+     ]
+    ]
+   }
   },
   "posts_publicats": 31
  },
@@ -1189,11 +1352,12 @@
   "fitxa": {
    "be": [
     "La nota és molt bona (4,8) i ja tenim 45 opinions (eren 22 al setembre).",
+    "La fitxa funciona: de juliol a desembre, 553 persones hi han demanat com arribar a l'escola, 456 han anat a la web i 101 han trucat. Octubre i novembre han mantingut unes 140 peticions de «com arribar-hi» al mes, gairebé com el setembre de les inscripcions.",
     "Cada post del blog es publica sol a la fitxa."
    ],
    "millorar": [
     "Al mapa només sortim quan la cerca és a prop de l'escola o diu «Sant Gervasi». Per sortir més: demanar ressenyes recents (amb paraules com «ballet», «claqué», «extraescolar»), pujar fotos noves cada mes i posar l'horari de Nadal.",
-    "Les dades de què fa la gent a la fitxa són de l'agost: cal tornar-les a mirar."
+    "Gairebé tothom que troba la fitxa ja ens buscava pel nom (156 de 175 cerques). Pocs ens descobreixen buscant «escola de dansa» o «ballet»: és el que han de fer pujar les ressenyes i les fotos."
    ]
   },
   "blog": {

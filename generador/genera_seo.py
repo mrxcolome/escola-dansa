@@ -277,6 +277,7 @@ def fitxa(d):
     r = f["ressenyes"]
     estrelles = "★" * round(r[-1][2]) + "☆" * (5 - round(r[-1][2]))
     it = f["interaccions"]
+    m = it["mesos"]
     z = d["zones"]["cerques"]
     nmap = [c["q"] for c in z if c["mapa"]]
     return f"""
@@ -289,8 +290,9 @@ def fitxa(d):
 <div class="k-val">{len(nmap)}<small> de {len(z)} cerques</small></div>
 <div class="k-expl">De les cerques clau de l'apartat 2, només sortim entre els 3 del mapa en: <b>{esc(", ".join(nmap)) or "cap"}</b>. A les altres, el mapa ensenya escoles més a prop de qui busca o amb més ressenyes recents.</div></div>
 <div class="carta"><div class="k-nom">què fa la gent a la fitxa ({it["periode"]})</div>
-<div class="accions"><div><b>{it["vistes"]}</b><span>la veuen</span></div><div><b>{it["web"]}</b><span>van a la web</span></div><div><b>{it["com_arribar"]}</b><span>com arribar</span></div><div><b>{it["trucades"]}</b><span>truquen</span></div></div>
-<div class="k-expl">{f["posts_publicats"]} posts del blog publicats sols a la fitxa.</div></div>
+<div class="accions"><div><b>{gran(it["vistes"])}</b><span>la veuen</span></div><div><b>{sum(v for _, v in m["com_arribar"])}</b><span>com arribar</span></div><div><b>{sum(v for _, v in m["web"])}</b><span>van a la web</span></div><div><b>{sum(v for _, v in m["trucades"])}</b><span>truquen</span></div></div>
+<div class="k-expl">«com arribar-hi» per mes (el desembre, fins al {dia(it["llegit"])})</div>{grafic([(a, b) for a, b in m["com_arribar"]])}
+<div class="k-expl">On la veuen: {esc(", ".join(f"{n} {v}" for n, v in it["on"]))}. Cerques que la mostren: {it["cerques"]}, i {it["termes"][0][1]} són pel nom de l'escola. {f["posts_publicats"]} posts del blog publicats sols a la fitxa.</div></div>
 </div>"""
 
 
