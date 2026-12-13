@@ -1528,7 +1528,7 @@
  },
  "barri": {
   "data": "2026-12-13",
-  "com": "Google Maps, buscant la mateixa paraula des de 6 punts del barri (com qui ho busca al mòbil des de casa) i comptant en quina posició sortim a la llista. Els anuncis no compten.",
+  "com": "Google Maps sense cap sessió de Google iniciada (com ho veuria una família qualsevol), buscant la mateixa paraula des de 6 punts del barri i comptant en quina posició sortim a la llista. Els anuncis no compten. Amb el compte de l'escola obert els resultats canvien molt, per això no serveix mirar-ho amb la sessió iniciada.",
   "punts": [
    [
     "escola",
@@ -1565,12 +1565,12 @@
    {
     "q": "escola de dansa",
     "mapa": {
-     "escola": 3,
-     "bonanova": 3,
-     "putxet": 9,
-     "sarria": 18,
-     "galvany": 33,
-     "gracia": 35
+     "escola": 1,
+     "bonanova": 13,
+     "putxet": 3,
+     "sarria": 30,
+     "galvany": 47,
+     "gracia": 57
     },
     "web": 2,
     "ia": "no n'hi ha"
@@ -1578,12 +1578,12 @@
    {
     "q": "extraescolars dansa",
     "mapa": {
-     "escola": 2,
-     "bonanova": 4,
-     "putxet": 9,
-     "sarria": 14,
-     "galvany": 16,
-     "gracia": 22
+     "escola": 4,
+     "bonanova": 9,
+     "putxet": 7,
+     "sarria": 16,
+     "galvany": 21,
+     "gracia": 27
     },
     "web": 2,
     "ia": "no n'hi ha"
@@ -1591,12 +1591,12 @@
    {
     "q": "ballet nens",
     "mapa": {
-     "escola": 5,
-     "bonanova": 6,
-     "putxet": 9,
-     "sarria": 20,
-     "galvany": 22,
-     "gracia": 26
+     "escola": 1,
+     "bonanova": 9,
+     "putxet": 6,
+     "sarria": 19,
+     "galvany": 23,
+     "gracia": 27
     },
     "web": 8,
     "ia": "no n'hi ha"
@@ -1604,12 +1604,12 @@
    {
     "q": "escuela de baile",
     "mapa": {
-     "escola": 8,
-     "bonanova": 14,
-     "putxet": 19,
-     "sarria": 29,
-     "galvany": 47,
-     "gracia": 52
+     "escola": 2,
+     "bonanova": 18,
+     "putxet": 11,
+     "sarria": 46,
+     "galvany": 71,
+     "gracia": 78
     },
     "web": 0,
     "ia": "no ens cita"
@@ -1617,12 +1617,12 @@
    {
     "q": "academia de baile",
     "mapa": {
-     "escola": 8,
-     "bonanova": 14,
-     "putxet": 18,
-     "sarria": 27,
-     "galvany": 49,
-     "gracia": 54
+     "escola": 2,
+     "bonanova": 21,
+     "putxet": 14,
+     "sarria": 54,
+     "galvany": 0,
+     "gracia": 0
     },
     "web": 0,
     "ia": "no ens cita"
@@ -1630,11 +1630,11 @@
    {
     "q": "clases de baile adultos",
     "mapa": {
-     "escola": 23,
-     "bonanova": 21,
-     "putxet": 27,
-     "sarria": 34,
-     "galvany": 57,
+     "escola": 5,
+     "bonanova": 29,
+     "putxet": 18,
+     "sarria": 52,
+     "galvany": 0,
      "gracia": 0
     },
     "web": 0,
@@ -1642,12 +1642,12 @@
    }
   ],
   "be": [
-   "Per a famílies del costat (fins a uns 600 m: la Bonanova, el Putxet) sortim entre els primers del mapa amb «escola de dansa», «extraescolars dansa» i «ballet nens».",
-   "Des de l'escola, als resultats normals de Google sortim 2ns per «escola de dansa» i «extraescolars dansa»."
+   "Des de la porta de l'escola sortim entre els 5 primers del mapa amb les 6 cerques: 1rs amb «escola de dansa» i «ballet nens», 2ns amb «escuela/academia de baile», 4ts amb «extraescolars» i 5ns per a adults.",
+   "Des del Putxet (uns 600 m) aguantem bé: 3rs amb «escola de dansa», 6ns amb «ballet nens» i 7ns amb «extraescolars»."
   ],
   "millorar": [
-   "A 1,5 km ja caiem molt: des de Sarrià, Galvany o Gràcia sortim del 14 al 35 per les mateixes cerques. Allà Google ensenya escoles més properes o amb més ressenyes.",
-   "Per a adults («clases de baile adultos») no sortim ni des de la porta (23a posició), i amb «escuela/academia de baile» som 8ns des de l'escola i molt avall a la resta. Les ressenyes que esmentin «adults», «classes de ball», «claqué» o «heels» hi ajudarien."
+   "El radi és molt curt: des de la Bonanova ja som del 9è al 29è, i a 1,5 km (Sarrià, Galvany, Gràcia) gairebé no sortim. Google ensenya primer les escoles més properes a qui busca, i per passar-les cal que la fitxa sigui més «forta»: més ressenyes recents, fotos noves i categories i serveis que encaixin amb el que busca la gent.",
+   "Les cerques en castellà («escuela/academia de baile», «clases de baile adultos») cauen més de pressa que les catalanes: des de la Bonanova som 18è-29è i a Galvany o Gràcia no sortim."
   ]
  }
 }
